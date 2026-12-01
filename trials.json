@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-11-30T13:21+00:00",
+ "generato_il": "2026-12-01T20:49+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -2389,7 +2389,7 @@
      "contatto": {
       "nome": "Miriam Casali",
       "ruolo": "Referente dello studio",
-      "telefono": "+39 0652252311",
+      "telefono": null,
       "email": "miriam.casali@sanraffaele.it",
       "origine": "registro"
      },
@@ -4035,7 +4035,7 @@
     "Sacituzumab Tirumotecan",
     "Cisplatin"
    ],
-   "aggiornato_registro": "2026-11-27",
+   "aggiornato_registro": "2026-12-01",
    "descrizione_originale": "Researchers are looking for new ways to treat people with proficient mismatch repair (pMMR) endometrial cancer (EC) that is advanced or recurrent.\n\n* EC is a type of cancer that starts in the tissues inside the uterus (womb)\n* pMMR indicates that certain normal proteins are present in the cancer cells\n* Advanced means the cancer has spread locally or to other parts of the body (metastatic) and cannot be removed with surgery\n* Recurrent means the cancer came back after surgery\n\nSacituzumab tirumotecan (also known as sac-TMT) and pembrolizumab are the study medicines. Sac-TMT is an antibody drug conjugate (ADC). An ADC attaches to specific targets on cancer cells and delivers treatment to destroy those cells.\n\nThe goal of this study is to learn if people who receive sac-TMT with pembrolizumab live longer and without the cancer getting worse compared to people who receive pembrolizumab alone.",
    "siti": [
     {
@@ -4752,10 +4752,10 @@
      "regione": "Lazio",
      "partner": false,
      "contatto": {
-      "nome": "Fabrizio Stocchi, MD, PhD",
+      "nome": "Alice Fognani",
       "ruolo": "Referente dello studio",
-      "telefono": "0652252311",
-      "email": "fabrizio.stocchi@sanraffaele.it",
+      "telefono": "3470594253",
+      "email": null,
       "origine": "registro"
      },
      "responsabile": null
@@ -6903,7 +6903,7 @@
     "ClinicalTrials.gov"
    ],
    "url": "https://clinicaltrials.gov/study/NCT07827963",
-   "titolo_originale": "VisMemoPD Protocol: an Observational Pilot Study on Spatial and Topographical Memory in Patients With Parkinson's Disease and Parkinsonism",
+   "titolo_originale": "Spatial and Topographical Memory in Patients With Parkinson's Disease and Parkinsonism",
    "macrogruppi": [
     "parkinson",
     "invecchiamento"
@@ -6924,7 +6924,7 @@
    "interventi": [
     "Multimodal visuospatial and topographical memory assessment"
    ],
-   "aggiornato_registro": "2026-09-18",
+   "aggiornato_registro": "2026-12-01",
    "descrizione_originale": "VISMEMO-PD is an observational pilot study aimed at investigating visuospatial memory in reaching space and topographical memory in navigational space in patients with Parkinson's disease and Parkinsonism. The protocol is based on the hypothesis that topographical memory may deteriorate before visuospatial memory, suggesting that navigational memory impairment could represent an early indicator of disease progression. The study will include 80 participants stratified into four groups: patients with mild Parkinson's disease, patients with moderate-advanced Parkinson's disease, patients with Parkinsonism, and healthy participants. Visuospatial memory will be assessed using the Corsi Block-tapping Test, while topographical memory will be assessed using the Walking Corsi Test. Walking motor patterns will be recorded using wearable inertial sensors from the MOVIT system, and visual exploration strategies will be assessed using a wearable Pupil Labs eye-tracking system. The integration of cognitive, motor, and eye-tracking measures may support the identification of early neuropsychological markers and the development of tailored neurorehabilitation pathways for individuals with Parkinson's disease and Parkinsonism.",
    "siti": [
     {
@@ -7309,7 +7309,7 @@
    "interventi": [
     "Cyklokapron 100mg/mL solution for injection/infusion, Sodium Chloride Injection BP 0.9% w/v"
    ],
-   "aggiornato_registro": "14/09/2026",
+   "aggiornato_registro": "30/11/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -7585,9 +7585,9 @@
    "eta_max": null,
    "sponsor": "Bristol-Myers Squibb Services Unlimited Company",
    "interventi": [
-    "Ozanimod HCl, Ozanimod HCl, Ozanimod HCl, FINGOLIMOD, Fingolimod 0.25 mg capsule, Fingolimod 0.5 mg capsule, Ozanimod HCl 0.23 mg , Ozanimod HCl 1 mg , Ozanimod HCl 0.0575 mg , Ozanimod HCl 0.25 mg, FINGOLIMOD, Ozanimod HCl"
+    "Ozanimod HCl 0.23 mg , Ozanimod HCl 1 mg , Ozanimod HCl 0.0575 mg , Ozanimod HCl 0.25 mg, Ozanimod HCl, FINGOLIMOD, Fingolimod 0.25 mg capsule, Fingolimod 0.5 mg capsule, Ozanimod HCl, Ozanimod HCl, Ozanimod HCl, FINGOLIMOD"
    ],
-   "aggiornato_registro": "17/11/2026",
+   "aggiornato_registro": "30/11/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -7855,6 +7855,106 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2022-502552-31-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2022-502552-31-00",
+   "titolo_originale": "A 2-Part, Multicenter, Randomized, Blinded, Active-Controlled Phase 2 Study to Sequentially Evaluate the Safety and Efficacy of BIIB091 Monotherapy and BIIB091 Combination Therapy With Diroximel Fumarate in Participants With Relapsing Forms of Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing Forms of Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Biogen Idec Research Limited",
+   "interventi": [
+    "BIIB091, Solu-Moderín 125 mg polvo y disolvente para solución inyectable, Use of placebo is for masking purposes only in this study. all participants will be randomized to one of the active treatment arms. this study does not have a placebo control group, i.e., no participant will receive placebo treatment only., Clariscan 0,5 mmol/ml Injektionslösung, BIIB091, Use of placebo is for masking purposes only in this study. All participants will be randomized to one of the active treatment arms. This study does not have a placebo control group, i.e., no participant will receive placebo\ntreatment only., Vumerity 231 mg gastro-resistant hard capsules"
+   ],
+   "aggiornato_registro": "24/02/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2022-502609-14-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2022-502609-14-00",
+   "titolo_originale": "A PHASE III MULTICENTER, RANDOMIZED, DOUBLE-BLIND, DOUBLE-DUMMY, PARALLEL-GROUP STUDY TO EVALUATE THE EFFICACY AND SAFETY OF FENEBRUTINIB COMPARED WITH TERIFLUNOMIDE IN ADULT PATIENTS WITH RELAPSING MULTIPLE SCLEROSIS",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing multiple sclerosis (RMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Fenebrutinib, Fenebrutinib, Fenebrutinib Placebo, AUBAGIO 14 mg film-coated tablets, Aubagio Placebo"
+   ],
+   "aggiornato_registro": "20/07/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2022-502611-10-00",
    "id_secondari": [],
    "fonti": [
@@ -7935,7 +8035,7 @@
    "interventi": [
     "Aubagio Placebo, Fenebrutinib, AUBAGIO 14 mg film-coated tablets, Fenebrutinib, Fenebrutinib Placebo"
    ],
-   "aggiornato_registro": "27/11/2026",
+   "aggiornato_registro": "30/11/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -8032,6 +8132,48 @@
    "placebo": null,
    "titolo_it": "Farmaco per demenza o declino cognitivo",
    "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con demenza o declino cognitivo.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-503289-22-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-503289-22-00",
+   "titolo_originale": "An Adaptive Phase 2a/2b, Randomized, Double-Blind, Parallel-Group Study to Investigate the Safety and Efficacy of LY3541860 Compared to Placebo in  Slowing the Occurrence of New T1 Gadolinium-Enhancing Lesions in Adult Participants with Relapsing Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Eli Lilly & Co.",
+   "interventi": [
+    "0.9% sodium chloride, GADOTERIC ACID\r"
+   ],
+   "aggiornato_registro": "09/01/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con sclerosi multipla.",
    "intervento_it": "Farmaco",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
@@ -8391,6 +8533,88 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2023-504358-36-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-504358-36-00",
+   "titolo_originale": "Randomized, double-blind, Phase 3 study comparing efficacy and safety of frexalimab (SAR441344) to teriflunomide in adult participants with relapsing forms of multiple sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "multiple sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Sanofi-Aventis Recherche & Developpement",
+   "interventi": [
+    ""
+   ],
+   "aggiornato_registro": "28/10/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Como",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Monza",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Saronno",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Florence",
+     "regione": "Toscana",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2023-504359-29-01",
    "id_secondari": [],
    "fonti": [
@@ -8534,6 +8758,48 @@
    "placebo": null,
    "titolo_it": "Farmaco per demenza o declino cognitivo",
    "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con demenza o declino cognitivo.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-505283-11-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505283-11-00",
+   "titolo_originale": "A phase IV, prospective, multicenter, open-label, mother-milk study to evaluate ofatumumab concentration in the breast milk of lactating women with relapsing forms of multiple sclerosis receiving ofatumumab (Kesimpta®)",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing forms of Multiple Sclerosis (RMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic use (Phase IV)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Novartis Pharma AG",
+   "interventi": [
+    "Kesimpta 20 mg solution for injection in pre-filled syringe"
+   ],
+   "aggiornato_registro": "07/07/2025",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic use (phase iv) che valuta un farmaco in persone con sclerosi multipla.",
    "intervento_it": "Farmaco",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
@@ -8705,6 +8971,172 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2023-505974-14-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505974-14-00",
+   "titolo_originale": "A Multicenter, Single-arm, Open-label, Extension, Rollover Study To Evaluate The Long-term Safety And Efficacy Of Ocrelizumab In Patients With Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple Sclerosis (MS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Ocrevus 300 mg concentrate for solution for infusion"
+   ],
+   "aggiornato_registro": "22/10/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Busto Arsizio",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-505975-54-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505975-54-00",
+   "titolo_originale": "A Phase III, Non-Inferiority, Randomized, Open-Label, Parallel Group, Multicenter Study to Investigate the Pharmacokinetics, Pharmacodynamics, Safety and Radiological and Clinical Effects of Subcutaneous Ocrelizumab Versus Intravenous Ocrelizumab in Patients with Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple Sclerosis (MS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Ocrevus, Ocrevus 300 mg concentrate for solution for infusion"
+   ],
+   "aggiornato_registro": "01/04/2025",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-505980-36-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-505980-36-00",
+   "titolo_originale": "A Phase IIIb Multicenter, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ocrelizumab in Adults With Primary Progressive Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Primary progressive multiple sclerosis (PPMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Placebo Ocrevus, Ocrevus 300 mg concentrate for solution for infusion, METHYLPREDNISOLONE SODIUM SUCCINATE, Dormutil N, METHYLPREDNISOLONE\r, METHYLPREDNISOLONE SODIUM SUCCINATE, METHYLPREDNISOLONE SODIUM SUCCINATE, Ocrevus 300 mg concentrate for solution for infusion, METHYLPREDNISOLONE SODIUM SUCCINATE, DIPHENHYDRAMINE HYDROCHLORIDE"
+   ],
+   "aggiornato_registro": "09/07/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2023-506170-12-00",
    "id_secondari": [],
    "fonti": [
@@ -8808,6 +9240,264 @@
    "placebo": null,
    "titolo_it": "Farmaco per demenza o declino cognitivo",
    "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con demenza o declino cognitivo.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-506429-13-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506429-13-00",
+   "titolo_originale": "An Open-Label, Single-Arm 4-Year Study to Evaluate Effectiveness and Safety of Ocrelizumab Treatment in Patients with Progressive Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Progressive multiple sclerosis (PMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Ocrevus 300 mg concentrate for solution for infusion, Ocrevus 300 mg concentrate for solution for infusion, Paracetamol Accord 1000 mg comprimate efervescente, Diphenhydramine Hydrochloride Tablets 50 mg, Methylprednisolone 500 mg powder and solvent for solution for injection/infusion"
+   ],
+   "aggiornato_registro": "09/10/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Florence",
+     "regione": "Toscana",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-506467-34-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506467-34-00",
+   "titolo_originale": "A Phase IIIb Multicenter, Randomized, Double-Blind, Controlled Study to Evaluate the Efficacy, Safety and Pharmacokinetics of a Higher Dose of Ocrelizumab in Adults With Relapsing Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing Multiple Sclerosis (MS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Ocrevus 300 mg concentrate for solution for infusion, Paracetamol 500mg Tablets, Methylprednisolone 500 mg powder and solvent for solution for injection/infusion, Placebo ocrelizumab, Diphenhydramine Hydrochloride Tablets 50 mg, Ocrevus 300 mg concentrate for solution for infusion"
+   ],
+   "aggiornato_registro": "11/05/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-506515-18-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506515-18-00",
+   "titolo_originale": "A Phase IIIB Multicenter, Randomized, Double-Blind, Controlled Study to Evaluate the Efficacy, Safety and Pharmacokinetics of a Higher Dose of Ocrelizumab in Adults with Primary Progressive Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Primary Progressive Multiple Sclerosis (PPMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Placebo Ocrelizumab, Paracetamol 500mg Tablets, Methylprednisolone 500 mg powder and solvent for solution for injection/infusion, Ocrevus 300 mg concentrate for solution for infusion, Ocrevus 300 mg concentrate for solution for infusion, Diphenhydramine Hydrochloride Tablets 50 mg"
+   ],
+   "aggiornato_registro": "11/05/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Busto Arsizio",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-506516-40-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506516-40-00",
+   "titolo_originale": "A Phase III Multicenter, Randomized, Double-Blind, Double-Dummy Study to Evaluate Safety and Efficacy of Ocrelizumab in Comparison with Fingolimod in Children and Adolescents with Relapsing-Remitting Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing-Remitting Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Placebo for FINGOLIMOD, Gilenya 0.25 mg hard capsules, Placebo for Ocrelizumab, Gilenya 0.25 mg hard capsules, Methylprednisolon acis 1000 mg Pulver und Lösungsmittel zur Herstellung einer Injektions- bzw. Infusionslösung, Gilenya 0.5 mg hard capsules, Gilenya 0.25 mg hard capsules, Reisetabletten AL\nDimenhydrinat 50 mg pro Tablette, Ocrevus 300 mg concentrate for solution for infusion, Methylprednisolon acis 250 mg Pulver und Lösungsmittel zur Herstellung einer Injektions- bzw. Infusionslösung"
+   ],
+   "aggiornato_registro": "06/11/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-506543-41-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-506543-41-00",
+   "titolo_originale": "A Single Arm, Open Label Multicentre Extension Study to Evaluate the Effectiveness and Safety of Ocrelizumab in Patients with Multiple Sclerosis Previously Enrolled in A F. Hoffmann-La Roche Sponsored Ocrelizumab Phase IIIb/IV Clinical Trial",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple sclerosis (MS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Methylprednisolone 500 mg powder and solvent for solution for injection/infusion, Ocrevus 300 mg concentrate for solution for infusion, Paracetamol Accord 1000 mg comprimate efervescente, Ocrevus 300 mg concentrate for solution for infusion, Diphenhydramine Hydrochloride Tablets 50 mg"
+   ],
+   "aggiornato_registro": "16/06/2025",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
    "intervento_it": "Farmaco",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
@@ -9119,6 +9809,48 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2023-507313-94-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-507313-94-00",
+   "titolo_originale": "An Open-Label, Parallel-Group Study to Evaluate Safety, Tolerability, Pharmacokinetics, and Pharmacodynamic Effects of Ocrelizumab in Children and Adolescents with Relapsing-Remitting Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing-Remitting Multiple Sclerosis (RRMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Ocrevus 300 mg concentrate for solution for infusion, Diphenhydramine Hydrochloride Tablets 50 mg, Methylprednisolone 500 mg powder and solvent for solution for injection/infusion, Ocrevus 300 mg concentrate for solution for infusion, Paracetamol 500mg Tablets"
+   ],
+   "aggiornato_registro": "29/06/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2023-507325-42-00",
    "id_secondari": [],
    "fonti": [
@@ -9230,6 +9962,64 @@
    "placebo": null,
    "titolo_it": "Farmaco per demenza o declino cognitivo",
    "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con demenza o declino cognitivo.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-507431-37-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-507431-37-00",
+   "titolo_originale": "An Open-Label, Rater-Blind, Randomized, Multi-Center, Parallel-Arm, Active-Comparator Study to Assess the Efficacy and Tolerability of Ofatumumab 20mg SC monthly vs. First Line DMT - physician’s choice in the treatment of newly diagnosed RMS (STHENOS)",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "relapsing multiple sclerosis (RMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Novartis Pharma AG",
+   "interventi": [
+    "TERIFLUNOMIDE, INTERFERON BETA-1A, DIROXIMEL FUMARATE, INTERFERON BETA-1A, INTERFERON BETA-1A, GLATIRAMER ACETATE, Betaferon 250 microgram/ml, powder and solvent for solution for injection, OFATUMUMAB, GLATIRAMER ACETATE, DIMETHYL FUMARATE, PEGINTERFERON BETA-1A, DIMETHYL FUMARATE"
+   ],
+   "aggiornato_registro": "02/06/2025",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Desio",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
    "intervento_it": "Farmaco",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
@@ -9409,6 +10199,48 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2023-509078-45-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-509078-45-00",
+   "titolo_originale": "A Phase 2 double blind, randomized, placebo controlled study evaluating the effect of SAR443820 on serum neurofilament levels in participants with multiple sclerosis, followed by an open-label long-term extension period",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Sanofi-Aventis Recherche & Developpement",
+   "interventi": [
+    "Matched placebo for product, GADOBUTROL\r, SAR443820"
+   ],
+   "aggiornato_registro": "18/10/2024",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2023-509275-17-00",
    "id_secondari": [],
    "fonti": [
@@ -9431,7 +10263,7 @@
    "interventi": [
     "OCRELIZUMAB, OCRELIZUMAB, LOU064"
    ],
-   "aggiornato_registro": "27/11/2026",
+   "aggiornato_registro": "30/11/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -9458,6 +10290,140 @@
      "contatto": null,
      "responsabile": null
     },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-509345-12-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-509345-12-00",
+   "titolo_originale": "A randomized, double-blind, double-dummy, parallel-group study, comparing the efficacy and safety of remibrutinib versus teriflunomide in participants with relapsing multiple sclerosis, followed by extended treatment with open-label remibrutinib",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Novartis Pharma AG",
+   "interventi": [
+    "MEDICINAL CHARCOAL\r, LOU064, COLESTYRAMINE\r, Placebo to teriflunomide 14 mg capsule, hard, TERIFLUNOMIDE, Placebo to Remibrutinib (LOU064) 100 mg film-coated tablet"
+   ],
+   "aggiornato_registro": "18/06/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-509357-31-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-509357-31-00",
+   "titolo_originale": "A Study to Investigate the Safety, Tolerability, Immunogenicity, Pharmacokinetics, and Pharmacodynamics of RO7121932 following Intravenous and Subcutaneous Administration in Participants with Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple Sclerosis (MS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Human Pharmacology (Phase I)- First administration to humans",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    ""
+   ],
+   "aggiornato_registro": "19/11/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di human pharmacology (phase i)- first administration to humans che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2023-509372-41-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-509372-41-00",
+   "titolo_originale": "A randomized, double-blind, double-dummy, parallel-group study, comparing the efficacy and safety of remibrutinib versus teriflunomide in participants with relapsing multiple sclerosis, followed by extended treatment with open-label remibrutinib",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Novartis Pharma AG",
+   "interventi": [
+    "Placebo to Remibrutinib (LOU064) 100 mg film-coated tablet, TERIFLUNOMIDE, Placebo to teriflunomide 14 mg capsule, hard, LOU064, MEDICINAL CHARCOAL\r, COLESTYRAMINE\r"
+   ],
+   "aggiornato_registro": "22/07/2026",
+   "descrizione_originale": null,
+   "siti": [
     {
      "nome": "Centro non specificato",
      "citta": "Pavia",
@@ -9997,6 +10963,56 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2024-511686-11-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-511686-11-00",
+   "titolo_originale": "A 2-year randomized, 3-arm, double-blind, non-inferiority study comparing the efficacy and safety of ofatumumab and siponimod versus fingolimod in pediatric patients with multiple sclerosis followed by an open-label extension",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple Sclerosis in pediatric patients"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Novartis Pharma AG",
+   "interventi": [
+    "BAF312, Placebo to Siponimod (BAF312) [Mayzent] film-coated tablets, Placebo to Ofatumumab (OMB157) [Kesimpta], BAF312, FINGOLIMOD HYDROCHLORIDE, BAF312, Placebo to Fingolimod (FTY720) [Gilenya] 0.25mg & 0.5mg, OFATUMUMAB, BAF312, FINGOLIMOD HYDROCHLORIDE, BAF312"
+   ],
+   "aggiornato_registro": "29/09/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Desio",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2024-511940-20-00",
    "id_secondari": [],
    "fonti": [
@@ -10429,6 +11445,48 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2024-513960-24-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-513960-24-00",
+   "titolo_originale": "Effects of ozanimod on myelin dynamics and neurodegeneration in patients with relapsingremitting multiple sclerosis: correlation with disease activity, cognition, fatigue,depression and quality of life",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Multiple sclerosis patients in relapse and remission form"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic use (Phase IV)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Ospedale San Raffaele S.r.l.",
+   "interventi": [
+    "Ozanimod HCl"
+   ],
+   "aggiornato_registro": "24/06/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic use (phase iv) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2024-514006-31-00",
    "id_secondari": [],
    "fonti": [
@@ -10524,6 +11582,72 @@
      "nome": "Centro non specificato",
      "citta": "Saronno",
      "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "2024-514495-41-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-514495-41-00",
+   "titolo_originale": "A Phase 3, randomized, double-blind, efficacy and safety study comparing SAR442168 to placebo in participants with primary progressive multiple sclerosis (PERSEUS)",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Primary Progressive Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Genzyme Corp.",
+   "interventi": [
+    "mannitol and microcrystalline cellulose, Tolebrutinib"
+   ],
+   "aggiornato_registro": "17/12/2025",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Saronno",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Florence",
+     "regione": "Toscana",
      "partner": false,
      "contatto": null,
      "responsabile": null
@@ -12449,7 +13573,7 @@
    "interventi": [
     "Orelabrutinib, Placebo tablets match with that of orelabrutinib (ICP-022) tablets in appearance, shape, size, and weight."
    ],
-   "aggiornato_registro": "20/11/2026",
+   "aggiornato_registro": "30/11/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -14107,56 +15231,6 @@
    "testo_generato": "regole"
   },
   {
-   "id": "NCT06248723",
-   "id_secondari": [],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT06248723",
-   "titolo_originale": "ItaliaN Study With Tailored Multidomain Interventions to Prevent Functional and Cognitive Decline in Community-dwelling Older Adults",
-   "macrogruppi": [
-    "invecchiamento"
-   ],
-   "condizioni": [
-    "Age-related Cognitive Decline"
-   ],
-   "tipo": "interventistico",
-   "fase": null,
-   "stato": "In reclutamento",
-   "eta_min": 60.0,
-   "eta_max": null,
-   "sponsor": "University of Milano Bicocca",
-   "interventi": [
-    "Nutritional intervention",
-    "Physical exercise",
-    "Cognitive training",
-    "Oral hygiene",
-    "Sleep quality",
-    "Control of cardiovascular, metabolic, and infectious risk factors",
-    "Pharmacological evaluation",
-    "Socializing",
-    "Self-administered interventions"
-   ],
-   "aggiornato_registro": "2025-07-29",
-   "descrizione_originale": "The goal of this interventional non-pharmacological study is to investigate the effects of a multi-domain intervention ( \"active intervention\"), compared to that followed by normal clinical practice (\"self-guided intervention\"), in older adults. The primary objective is whether these interventions can prevent functional and cognitive decline in at-risk subjects.\n\nThe multi-domain interventions will include physical exercise, a Mediterranean diet-based nutritional plan, cognitive training, regular medical check-ups, oral hygiene treatments and counseling, monitoring and counseling on visual and auditory abilities, counseling on sleep hygiene and treatment, control of cardiovascular, metabolic, and infectious risk factors, adjustment of drug therapy, suggestions for improving social interactions.",
-   "siti": [
-    {
-     "nome": "Fondazione IRCCS San Gerardo dei Tintori",
-     "citta": "Monza",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Intervento per demenza o declino cognitivo: Nutritional intervention",
-   "sintesi_it": "Studio che valuta un intervento (Nutritional intervention) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 1340 partecipanti.",
-   "intervento_it": "Intervento (Nutritional intervention)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
    "id": "NCT06258109",
    "id_secondari": [],
    "fonti": [
@@ -15000,7 +16074,7 @@
    "interventi": [
     "Observation"
    ],
-   "aggiornato_registro": "2026-09-02",
+   "aggiornato_registro": "2026-12-01",
    "descrizione_originale": "MARKERS-NDD is a prospective, observational, longitudinal study, which aims to collect data from patients affected by neurodegenerative diseases (NDD) followed longitudinally for routine examinations performed as part of normal clinical practice. Data collected from clinical evaluations, movement analysis, brain imaging, neuropsychological and electroencephalographic assessments, blood chemistry tests will be analysed to carry out statistical investigations and predictive analyses, also using artificial intelligence systems, which allow the identification of new early markers of diagnosis and prognosis of neurodegenerative diseases.",
    "siti": [
     {
@@ -15010,6 +16084,14 @@
      "partner": false,
      "contatto": null,
      "responsabile": "Maria Francesca De Pandis, MD, PhD, Neurologist"
+    },
+    {
+     "nome": "Clinical Trial Center (CTC)- Centro Ricerca Parkinson e Disordini del Movimento",
+     "citta": "Roma",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": "Fabrizio Stocchi, MD, PhD"
     }
    ],
    "placebo": null,
