@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-04T04:07+00:00",
+ "generato_il": "2026-12-05T11:45+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -1929,8 +1929,8 @@
     "Rescue Medications",
     "HER3-DXd"
    ],
-   "aggiornato_registro": "2026-09-03",
-   "descrizione_originale": "This is a phase 1/2 multicenter, open-label umbrella platform study that will evaluate the safety and efficacy of sacituzumab tirumotecan (MK-2870) plus paclitaxel versus ramucirumab plus paclitaxel, and HER3-DXD plus ramucirumab versus ramucirumab plus paclitaxel for the treatment of participants with advanced or metastatic gastric adenocarcinoma, gastroesophageal junction (GEJ) adenocarcinoma, or esophageal adenocarcinoma who have failed 1 prior line of therapy. This is an estimation study, and no formal hypothesis testing will be performed.",
+   "aggiornato_registro": "2026-12-04",
+   "descrizione_originale": "This is a phase 1/2 multicenter, open-label umbrella platform study that will evaluate the safety and efficacy of sacituzumab tirumotecan (MK-2870) plus paclitaxel versus ramucirumab plus paclitaxel, and patritumab deruxtecan (HER3-DXd) plus ramucirumab versus ramucirumab plus paclitaxel for the treatment of participants with advanced or metastatic gastric adenocarcinoma, gastroesophageal junction (GEJ) adenocarcinoma, or esophageal adenocarcinoma who have failed 1 prior line of therapy. This is an estimation study, and no formal hypothesis testing will be performed.",
    "siti": [
     {
      "nome": "Fondazione IRCCS Istituto Nazionale dei Tumori-Struttura Complessa Oncologia Medica 1 ( Site 7200)",
@@ -1965,7 +1965,7 @@
    ],
    "placebo": false,
    "titolo_it": "Farmaco biologico per malattia di Parkinson: Ramucirumab",
-   "sintesi_it": "Studio di fase 1 / fase 2 che valuta un farmaco biologico (Ramucirumab) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. I partecipanti non sanno a quale gruppo appartengono. In totale lo studio prevede circa 210 partecipanti.",
+   "sintesi_it": "Studio di fase 1 / fase 2 che valuta un farmaco biologico (Ramucirumab) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. I partecipanti non sanno a quale gruppo appartengono. In totale lo studio prevede circa 220 partecipanti.",
    "intervento_it": "Farmaco biologico (Ramucirumab)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
@@ -4181,7 +4181,7 @@
     "Capecitabine",
     "Olaparib"
    ],
-   "aggiornato_registro": "2026-11-27",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "Researchers are looking for new ways to treat types of breast cancer that are both:\n\n* High-risk, which means the cancer may have a higher chance of getting worse or coming back after treatment\n* Early-stage, which means the cancer is in the breast or the lymph nodes around the breast The 2 types of breast cancer in this study are triple-negative breast cancer (TNBC) and hormone receptor (HR)-low positive/human epidermal growth factor receptor-2 (HER2) negative breast cancer. These cancers have zero or a low amount of a protein called HER2 and other proteins that attach to the hormones estrogen or progesterone.\n\nSacituzumab tirumotecan (also known as sac-TMT or MK-2870), the study medicine, is a type of targeted therapy. A targeted therapy is a treatment that works to control how specific types of cancer cells grow and spread.\n\nThe main goals of this study are to learn if people who receive sac-TMT, pembrolizumab, and chemotherapy:\n\n* Have fewer cancer cells found in the tumors and lymph nodes removed during surgery compared to those who receive only pembrolizumab and chemotherapy\n* Live longer without the cancer growing, spreading, or coming back compared to people who receive only pembrolizumab with chemotherapy",
    "siti": [
     {
@@ -4655,56 +4655,6 @@
    "testo_generato": "regole"
   },
   {
-   "id": "NCT07075770",
-   "id_secondari": [],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT07075770",
-   "titolo_originale": "Novel Personalized Non Invasive Combined Magnetic and Electrical Stimulation of the DMN in Mild AD Patients",
-   "macrogruppi": [
-    "invecchiamento"
-   ],
-   "condizioni": [
-    "Alzheimer Disease"
-   ],
-   "tipo": "interventistico",
-   "fase": null,
-   "stato": "In reclutamento",
-   "eta_min": 50.0,
-   "eta_max": 85.0,
-   "sponsor": "I.R.C.C.S. Fondazione Santa Lucia",
-   "interventi": [
-    "Combined iTBS-tACS",
-    "iTBS-sham tACS",
-    "sham iTBS- sham tACS"
-   ],
-   "aggiornato_registro": "2026-01-13",
-   "descrizione_originale": "Alzheimer's disease (AD) is increasingly recognized as a disorder marked by early synaptic dysfunction and disrupted brain network connectivity, beyond the traditional focus on amyloid pathology. Synaptic plasticity (crucial for learning and memory) is compromised in AD and represents a promising therapeutic target. In particular, alterations in the Default Mode Network (DMN), especially in regions like the precuneus, suggest that restoring connectivity and enhancing plasticity may improve cognitive outcomes. This project proposes a novel, precision-delivered non-invasive brain stimulation protocol that combines repetitive transcranial magnetic stimulation (rTMS) and transcranial alternating current stimulation (tACS) over the DMN. The intervention will be evaluated through cognitive testing, blood-based biomarkers, MRI and TMS-EEG, alongside immersive virtual environments to assess sensorimotor and cognitive function. This approach aims to test neuromodulation strategies capable of slowing neurodegeneration and supporting early detection and rehabilitation in AD.",
-   "siti": [
-    {
-     "nome": "IRCCS Santa Lucia Foundation",
-     "citta": "Rome",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": {
-      "nome": "Giacomo Koch, Prof",
-      "ruolo": "Referente dello studio",
-      "telefono": null,
-      "email": "g.koch@hsantalucia.it",
-      "origine": "registro"
-     },
-     "responsabile": null
-    }
-   ],
-   "placebo": true,
-   "titolo_it": "Dispositivo medico per demenza o declino cognitivo: Combined iTBS-tACS",
-   "sintesi_it": "Studio che valuta un dispositivo medico (Combined iTBS-tACS) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 60 partecipanti.",
-   "intervento_it": "Dispositivo medico (Combined iTBS-tACS)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
    "id": "NCT07097103",
    "id_secondari": [],
    "fonti": [
@@ -5005,7 +4955,7 @@
     "Orforglipron",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-11-24",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "The purpose of this study is to measure cardiovascular outcomes with orforglipron compared with placebo in participants with atherosclerotic cardiovascular disease (ASCVD) and/or chronic kidney disease (CKD). Participation in the study will last about 5 years.",
    "siti": [
     {
@@ -10327,9 +10277,9 @@
    "eta_max": null,
    "sponsor": "Novartis Pharma AG",
    "interventi": [
-    "MEDICINAL CHARCOAL\r, LOU064, COLESTYRAMINE\r, Placebo to teriflunomide 14 mg capsule, hard, TERIFLUNOMIDE, Placebo to Remibrutinib (LOU064) 100 mg film-coated tablet"
+    "MEDICINAL CHARCOAL\r, LOU064, Placebo to Remibrutinib (LOU064) 100 mg film-coated tablet, COLESTYRAMINE\r, Placebo to teriflunomide 14 mg capsule, hard, TERIFLUNOMIDE"
    ],
-   "aggiornato_registro": "18/06/2026",
+   "aggiornato_registro": "04/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13315,7 +13265,7 @@
    "interventi": [
     "Mivelsiran, Isotonic aqueous buffer suitable for IT injection"
    ],
-   "aggiornato_registro": "08/10/2026",
+   "aggiornato_registro": "04/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13573,7 +13523,7 @@
    "interventi": [
     "Orelabrutinib, Placebo tablets match with that of orelabrutinib (ICP-022) tablets in appearance, shape, size, and weight."
    ],
-   "aggiornato_registro": "01/12/2026",
+   "aggiornato_registro": "04/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -15092,7 +15042,7 @@
    "interventi": [
     "WATCHMAN device"
    ],
-   "aggiornato_registro": "2026-09-18",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "LAAOS-4 aims to determine if catheter-based endovascular left atrial appendage occlusion prevents ischemic stroke or systemic embolism in participants with atrial fibrillation, who remain at high risk of stroke, despite receiving ongoing treatment with oral anticoagulation.",
    "siti": [
     {
@@ -15102,6 +15052,14 @@
      "partner": false,
      "contatto": null,
      "responsabile": "Diego Maffeo, MD"
+    },
+    {
+     "nome": "Fondazione Toscana Gabriele Monasterio",
+     "citta": "Pisa",
+     "regione": "Toscana",
+     "partner": false,
+     "contatto": null,
+     "responsabile": "Alberto Ranieri De Caterina, MD"
     }
    ],
    "placebo": false,
@@ -15722,7 +15680,7 @@
     "ITI-1284",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-11-03",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "This is a multicenter, randomized, double-blind, parallel-group, placebo-controlled, flexible-dose study evaluating the efficacy, safety, and tolerability of ITI-1284 compared with placebo in the treatment of psychosis in patients with AD.",
    "siti": [
     {
@@ -17827,6 +17785,50 @@
    "testo_generato": "regole"
   },
   {
+   "id": "NCT07075770",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07075770",
+   "titolo_originale": "Novel Personalized Non Invasive Combined Magnetic and Electrical Stimulation of the DMN in Mild AD Patients",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Alzheimer Disease"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "In reclutamento",
+   "eta_min": 50.0,
+   "eta_max": 85.0,
+   "sponsor": "I.R.C.C.S. Fondazione Santa Lucia",
+   "interventi": [
+    "Combined iTBS-tACS",
+    "iTBS-sham tACS",
+    "sham iTBS- sham tACS"
+   ],
+   "aggiornato_registro": "2026-01-13",
+   "descrizione_originale": "Alzheimer's disease (AD) is increasingly recognized as a disorder marked by early synaptic dysfunction and disrupted brain network connectivity, beyond the traditional focus on amyloid pathology. Synaptic plasticity (crucial for learning and memory) is compromised in AD and represents a promising therapeutic target. In particular, alterations in the Default Mode Network (DMN), especially in regions like the precuneus, suggest that restoring connectivity and enhancing plasticity may improve cognitive outcomes. This project proposes a novel, precision-delivered non-invasive brain stimulation protocol that combines repetitive transcranial magnetic stimulation (rTMS) and transcranial alternating current stimulation (tACS) over the DMN. The intervention will be evaluated through cognitive testing, blood-based biomarkers, MRI and TMS-EEG, alongside immersive virtual environments to assess sensorimotor and cognitive function. This approach aims to test neuromodulation strategies capable of slowing neurodegeneration and supporting early detection and rehabilitation in AD.",
+   "siti": [
+    {
+     "nome": "IRCCS Santa Lucia Foundation",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": true,
+   "titolo_it": "Dispositivo medico per demenza o declino cognitivo: Combined iTBS-tACS",
+   "sintesi_it": "Studio che valuta un dispositivo medico (Combined iTBS-tACS) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 60 partecipanti.",
+   "intervento_it": "Dispositivo medico (Combined iTBS-tACS)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "NCT07095465",
    "id_secondari": [
     "2025-521711-39-00"
@@ -18060,7 +18062,7 @@
     "Prasinezumab",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-11-05",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "The purpose of this study is to evaluate the efficacy, safety, and pharmacokinetics (PK) of prasinezumab compared with placebo in participants with early-stage Parkinson's disease (PD) on stable symptomatic monotherapy with levodopa.",
    "siti": [
     {
@@ -19145,7 +19147,7 @@
     "Concomitant pulsed field ablation (PFA) and left atrial appendage closure (LAAC) during one interventional case",
     "Concomitant Pulsed Field Ablation and Left Atrial Appendage Closure"
    ],
-   "aggiornato_registro": "2026-11-20",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "The OPTION-EMEA post-market study is intended to gather real world clinical data for patients undergoing AF ablation with the FARAPULSE™ Pulsed Field Ablation (PFA) System and subsequent left atrial appendage closure (LAAC) with a WATCHMAN FLX™ Pro or WATCHMAN FLX device during one interventional case.\n\nThe study will include patients that are clinically indicated for atrial fibrillation (AF) ablation using the FARAPULSE PFA System and for left atrial appendage closure (LAAC) treatment using a WATCHMAN FLX Pro or WATCHMAN FLX device as part of the patient's standard of care determined by their doctor's medical judgement.",
    "siti": [
     {
@@ -19503,7 +19505,7 @@
     "Pridopidine",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-11-27",
+   "aggiornato_registro": "2026-12-04",
    "descrizione_originale": "The goal of this clinical trial is to learn if pridopidine can slow the clinical decline of Huntington's Disease (HD) in adult participants. It will also inform about the safety of pridopidine.\n\nThe main questions the study aims to answer are:\n\nDoes pridopidine slow the overall worsening of HD over 1 year? Does pridopidine slow the worsening of specific aspects of HD over 1 year, namely the clinical progression, the ability to perform daily life activities (functional capacity), the mind's ability to process information (cognition), working of the muscles (motor function), and quality of life?\n\nResearchers will compare the drug pridopidine to a placebo (a look-alike substance that contains no drug) to see if pridopidine works better than placebo to treat HD. During the first year of the study, participants will have the same chance to receive either pridopidine or placebo.\n\nParticipants will:\n\nTake 1 pridopidine or placebo capsule twice daily for 12 months. Visit the clinic 6 times within 1 year for checkups and tests.\n\nAll participants who complete this 1-year placebo-controlled study period will roll over into an additional 2-year study period during which all participants will receive pridopidine treatment, including participants who had received placebo during the first year. During this additional 2-year treatment period participants will visit the clinic a total of 6 times for checkups and tests.",
    "siti": [
     {
@@ -20259,6 +20261,97 @@
    "titolo_it": "Programma riabilitativo o comportamentale per demenza o declino cognitivo: MoCA Test",
    "sintesi_it": "Studio che valuta un programma riabilitativo o comportamentale (MoCA Test) in persone con demenza o declino cognitivo. In totale lo studio prevede circa 220 partecipanti.",
    "intervento_it": "Programma riabilitativo o comportamentale (MoCA Test)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT07975214",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07975214",
+   "titolo_originale": "Cortico-Hippocampal Stimulation and Associative Memory in MCI",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Mild Cognitive Impairment (MCI)",
+    "Prodromal Alzheimer's Disease"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "Reclutamento in apertura",
+   "eta_min": 50.0,
+   "eta_max": 85.0,
+   "sponsor": "LIFE - Research and Care Institute - Santa Lucia IRCCS",
+   "interventi": [
+    "real iTBS-γtACS + real tTIS",
+    "real iTBS-tACS + sham tTIS",
+    "sham iTBS-tACS + real tTIS",
+    "sham iTBS-tACS + sham tTIS"
+   ],
+   "aggiornato_registro": "2026-12-04",
+   "descrizione_originale": "This study aims to develop a new, non-invasive brain stimulation approach to help improve memory in people with Mild Cognitive Impairment (MCI) or early-stage Alzheimer's disease.\n\nMemory problems are among the earliest symptoms of Alzheimer's disease. At these early stages, the brain still has the ability to adapt and reorganize, making it a promising time to explore new treatments that may help preserve memory and slow cognitive decline.\n\nThe study will combine different types of non-invasive brain stimulation to target two brain areas involved in memory: the precuneus, which is part of a network connecting different brain regions, and the hippocampus, which plays a key role in forming and retrieving memories. By stimulating these areas in a coordinated way, this study aims to strengthen communication between them and improve memory performance.\n\nA total of 35 participants will take part in the study. Each participant will receive different combinations of active and sham (placebo-like) stimulation, allowing researchers to compare their effects. The stimulation will be personalized using individual brain scans and brain activity recordings.\n\nMemory will be assessed using a task in which participants learn and recall associations between faces and names. Researchers will also examine how quickly participants retrieve information and whether individual brain responses can help predict treatment effects.\n\nThe ultimate goal is to determine whether combining brain stimulation te",
+   "siti": [
+    {
+     "nome": "LIFE - IRCCS Santa Lucia Foundation",
+     "citta": "Roma",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": true,
+   "titolo_it": "Dispositivo medico per demenza o declino cognitivo: real iTBS-γtACS + real tTIS",
+   "sintesi_it": "Studio che valuta un dispositivo medico (real iTBS-γtACS + real tTIS) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve una procedura simulata, senza effetto. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 35 partecipanti.",
+   "intervento_it": "Dispositivo medico (real iTBS-γtACS + real tTIS)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT07977229",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07977229",
+   "titolo_originale": "A Novel Test Trio to Detect Amyloid Beta Peptides in Blood and Saliva",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Alzheimer's Disease (AD)",
+    "Mild Cognitive Impairment (MCI)",
+    "Healthy Adult Participants"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "Reclutamento in apertura",
+   "eta_min": 60.0,
+   "eta_max": 80.0,
+   "sponsor": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS",
+   "interventi": [
+    "BloodCellDx-AD",
+    "SalivaDx-AD"
+   ],
+   "aggiornato_registro": "2026-12-04",
+   "descrizione_originale": "FluiDx-AD aims to transform the diagnosis of Alzheimer's disease (AD) and prepare EU healthcare systems for the advent of new AD therapies through a first-of-its-kind suite of three in vitro diagnostic tests. FluiDx-AD tests detect a unique and proprietary panel of biomarkers in easily accessible body fluids (saliva and plasma/blood), enabling widespread, patient-empowering and inclusive AD diagnosis, with accuracy at least equivalent to that of the expensive and invasive procedures currently in use.\n\nFluiDx-AD tests have the potential to shorten the AD diagnostic timeline by 7-15 years by detecting biomarkers that signal the onset of AD several years before the appearance of clinical symptoms. Early diagnosis enables more timely access to preventive interventions, which are now more effective thanks to next-generation immunotherapies.\n\nHowever, the clinical use of these new drugs remains controversial due to the serious side effects they cause in some patients. FluiDx-AD tests offer a pioneering tool for stratifying and monitoring patients eligible for these drugs, with the aim of reducing associated risks and accelerating their regulatory approval in the EU.\n\nThe FluiDx-AD tests are therefore designed to work in a complementary and sequential manner, covering the entire AD diagnostic pathway (from large-scale screening to confirmatory diagnosis, through to patient stratification and monitoring). They address key challenges in early AD diagnosis and prevention using novel dr",
+   "siti": [
+    {
+     "nome": "Fondazione Policlinico Universitario A. Gemelli IRCCS",
+     "citta": "Roma",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": false,
+   "titolo_it": "Dispositivo medico per demenza o declino cognitivo: BloodCellDx-AD",
+   "sintesi_it": "Studio che valuta un dispositivo medico (BloodCellDx-AD) in persone con demenza o declino cognitivo. In totale lo studio prevede circa 100 partecipanti.",
+   "intervento_it": "Dispositivo medico (BloodCellDx-AD)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   }
