@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-07T13:03+00:00",
+ "generato_il": "2026-12-08T14:12+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -524,7 +524,7 @@
    "interventi": [
     "rehabilitation"
    ],
-   "aggiornato_registro": "2025-03-11",
+   "aggiornato_registro": "2026-12-08",
    "descrizione_originale": "Pathology registers are scientific research tools for the development of epidemiological and clinical studies and health planning, which allows access to useful elements for planning adequate health services. The Registry collects demographic, clinical and functional data of stroke patients and arises from the need to order and update this information for epidemiological and research purposes, for a better knowledge of this pathology from a rehabilitation point of view and to accelerate the development of new treatments.",
    "siti": [
     {
@@ -537,6 +537,20 @@
       "ruolo": "Referente dello studio",
       "telefono": null,
       "email": "mbianco@dongnocchi.it",
+      "origine": "registro"
+     },
+     "responsabile": null
+    },
+    {
+     "nome": "Fondazione Don Carlo Gnocchi, Centro Santa Maria alla Pineta",
+     "citta": "Marina di Massa",
+     "regione": "Toscana",
+     "partner": false,
+     "contatto": {
+      "nome": "Caterina Tramonti, MD",
+      "ruolo": "Referente dello studio",
+      "telefono": "+39 0585 8632111",
+      "email": "ctramonti@dongnocchi.it",
       "origine": "registro"
      },
      "responsabile": null
@@ -1641,7 +1655,7 @@
     "Placebo",
     "Pembrolizumab"
    ],
-   "aggiornato_registro": "2026-11-12",
+   "aggiornato_registro": "2026-12-08",
    "descrizione_originale": "This is a study evaluating the efficacy and safety of calderasib with pembrolizumab as first-line treatment in participants with locally advanced or metastatic non-small cell lung cancer (NSCLC) with identified Kirsten rat sarcoma viral oncogene homolog G12C (KRAS G12C) mutation and programmed cell death ligand 1 (PD-L1) tumor proportion score (TPS) ≥50%. There is one primary study hypothesis:\n\nCombination of calderasib and pembrolizumab is superior to placebo plus pembrolizumab with respect to progression free survival (PFS) per Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 1.1) by blinded independent central review (BICR).",
    "siti": [
     {
@@ -2106,7 +2120,7 @@
     "Oxaliplatin",
     "Patritumab Deruxtecan"
    ],
-   "aggiornato_registro": "2026-11-30",
+   "aggiornato_registro": "2026-12-07",
    "descrizione_originale": "This is a phase 1/2, multicenter, open-label umbrella platform study that will evaluate the safety and tolerability of investigational agents with pembrolizumab and fluoropyrimidine chemotherapy for the first-line (1L) treatment of participants with locally advanced unresectable or metastatic human epidermal growth factor receptor 2 (HER2)-negative gastric, gastroesophageal junction, or esophageal adenocarcinoma.\n\nThis substudy will have two phases: a safety lead-in phase and an efficacy phase. The safety lead-in phase will be used to evaluate the safety and tolerability, and to establish a recommended Phase 2 dose (RP2D) for investigational agents in combination with chemotherapy and immunotherapy. There is no formal hypothesis in this study.",
    "siti": [
     {
@@ -5057,6 +5071,69 @@
    "testo_generato": "regole"
   },
   {
+   "id": "NCT07252739",
+   "id_secondari": [
+    "2025-521939-36-00"
+   ],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07252739",
+   "titolo_originale": "KEYMAKER-U01 Substudy 01J: A Study of Pembrolizumab Plus MK-1084 in Participants With Non-Small Cell Lung Cancer (NSCLC) With Kirsten Rat Sarcoma Viral Oncogene Homolog (KRAS) G12C Mutations (MK-3475-01J/KEYMAKER-U01J)",
+   "macrogruppi": [
+    "parkinson",
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Malignant Neoplasm"
+   ],
+   "tipo": "interventistico",
+   "fase": "Fase 2",
+   "stato": "In reclutamento",
+   "eta_min": 18.0,
+   "eta_max": null,
+   "sponsor": "Merck Sharp & Dohme LLC",
+   "interventi": [
+    "MK-1084",
+    "Pembrolizumab",
+    "Cetuximab",
+    "Sacituzumab tirumotecan (sac-TMT)",
+    "Rescue medication"
+   ],
+   "aggiornato_registro": "2026-12-07",
+   "descrizione_originale": "Researchers want to learn if using a study medicine called MK-1084 can help treat Non-Small Cell Lung Cancer (NSCLC). MK-1084 is a type of treatment called targeted therapy for the Kirsten rat sarcoma viral oncogene homolog (KRAS) G12C gene change. The goal of this study is to learn about the safety of MK-1084 and to learn how many people have the cancer get smaller or go away during the study treatment.",
+   "siti": [
+    {
+     "nome": "Azienda Ospedaliera S. Giovanni Addolorata ( Site 0177)",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": {
+      "nome": "Study Coordinator",
+      "ruolo": "Referente dello studio",
+      "telefono": "+390677054412",
+      "email": null,
+      "origine": "registro"
+     },
+     "responsabile": null
+    },
+    {
+     "nome": "Fondazione IRCCS Istituto Nazionale Dei Tumori ( Site 0175)",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": false,
+   "titolo_it": "Farmaco per malattia di Parkinson: MK-1084",
+   "sintesi_it": "Studio di fase 2 che valuta un farmaco (MK-1084) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. I partecipanti non sanno a quale gruppo appartengono. In totale lo studio prevede circa 140 partecipanti.",
+   "intervento_it": "Farmaco (MK-1084)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "NCT07259499",
    "id_secondari": [],
    "fonti": [
@@ -7259,7 +7336,7 @@
    "interventi": [
     "Cyklokapron 100mg/mL solution for injection/infusion, Sodium Chloride Injection BP 0.9% w/v"
    ],
-   "aggiornato_registro": "02/12/2026",
+   "aggiornato_registro": "07/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -10279,7 +10356,7 @@
    "interventi": [
     "MEDICINAL CHARCOAL\r, LOU064, Placebo to Remibrutinib (LOU064) 100 mg film-coated tablet, COLESTYRAMINE\r, Placebo to teriflunomide 14 mg capsule, hard, TERIFLUNOMIDE"
    ],
-   "aggiornato_registro": "04/12/2026",
+   "aggiornato_registro": "07/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13523,7 +13600,7 @@
    "interventi": [
     "Orelabrutinib, Placebo tablets match with that of orelabrutinib (ICP-022) tablets in appearance, shape, size, and weight."
    ],
-   "aggiornato_registro": "04/12/2026",
+   "aggiornato_registro": "07/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -15342,7 +15419,7 @@
    "interventi": [
     "HEAD DOWN TILT -10° to -15°"
    ],
-   "aggiornato_registro": "2026-05-06",
+   "aggiornato_registro": "2026-12-07",
    "descrizione_originale": "The DOWN-SUITE study is multicenter, randomised, controlled, open-label clinical trial with blinded outcome assessment comparing collateral status in patients with acute ischemic stroke treated with an in-hospital application of head down tilt -10° to -15° (HDT15) versus usual positioning (0° to +30°) before endovascular mechanical thrombectomy.\n\nThis study will involve adult patients who are eligible for mechanical thrombectomy and who have acute ischemic stroke due to left or right middle cerebral artery occlusion (M1 segment).\n\nThe investigators hypothesise that HDT15, applied in acute ischemic stroke patients with a large vessel occlusion, will improve collateral circulation, prolong the survival of the ischemic penumbra and improve the clinical benefit from mechanical thrombectomy compared with standard of care (usual positioning 0° to +30°).",
    "siti": [
     {
@@ -16317,89 +16394,6 @@
    "titolo_it": "Dispositivo medico per ictus: ROOMMATE 1st",
    "sintesi_it": "Studio che valuta un dispositivo medico (ROOMMATE 1st) in persone con ictus. I partecipanti sono assegnati a caso a gruppi diversi. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 200 partecipanti.",
    "intervento_it": "Dispositivo medico (ROOMMATE 1st)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
-   "id": "NCT06775028",
-   "id_secondari": [],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT06775028",
-   "titolo_originale": "Integrated Approach in Frail Older People with Atrial Fibrillation",
-   "macrogruppi": [
-    "ictus"
-   ],
-   "condizioni": [
-    "Atrial Fibrillation (AF)",
-    "Hypertension",
-    "Coronary Arterial Disease (CAD)",
-    "Heart Failure",
-    "COPD",
-    "Peripheral Arterial Disease",
-    "CKD",
-    "Diabetes Mellitus",
-    "Stroke",
-    "TIA (Transient Ischemic Attack)"
-   ],
-   "tipo": "interventistico",
-   "fase": null,
-   "stato": "In reclutamento",
-   "eta_min": 65.0,
-   "eta_max": null,
-   "sponsor": "Heart Care Foundation",
-   "interventi": [
-    "iABC platform use"
-   ],
-   "aggiornato_registro": "2025-01-14",
-   "descrizione_originale": "The study will verify if a structured multidisciplinary approach (called iABC), aimed to improve the appropriate management of elderly AF patients with multimorbidity (the i-ABC group), would provide a clear evidence of an improvement in clinical conditions and quality of life compared to usual clinical care. The i-ABC group in AFFIRMO will follow the ABC pathway, focused on three domains: avoid stroke with anticoagulation (with optimized VKA or label-adherent DOAC use); better symptom management; and optimized management of associated cardiovascular and non cardiovascular comorbidities.\n\nThe study will be conducted in Bulgaria, Denmark, Italy, Romania, Serbia and Spain .",
-   "siti": [
-    {
-     "nome": "Policlinico Umberto Primo-Medicina Interna E Immunologia Clinica",
-     "citta": "Roma",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Istituti Clinici Scientifici Maugeri Irccs Sede Di Milano-Uo Cure Subacute",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Fondazione Irccs San Gerardo Dei Tintori - Ospedale San Gerardo - U.O.C. Cardiologia",
-     "citta": "Monza",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Ospedale Santa Maria Nuova-Cardiologia - Firenze 1",
-     "citta": "Florence",
-     "regione": "Toscana",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Ospedale Della Misericordia-U.O. Di Cardiologia",
-     "citta": "Grosseto",
-     "regione": "Toscana",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Intervento per ictus: iABC platform use",
-   "sintesi_it": "Studio che valuta un intervento (iABC platform use) in persone con ictus. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 1250 partecipanti.",
-   "intervento_it": "Intervento (iABC platform use)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -18166,7 +18160,7 @@
     "Prednisone/Prednisolone",
     "Androgen Deprivation Therapy (ADT)"
    ],
-   "aggiornato_registro": "2026-11-13",
+   "aggiornato_registro": "2026-12-07",
    "descrizione_originale": "The purpose of this study is to evaluate the safety, tolerability, and efficacy of two different treatment combinations of tulmimetostat in participants with de novo or recurrent metastatic hormone-sensitive prostate cancer (mHSPC). Phase I aims to determine the recommended dose(s) for expansion (RDE) of tulmimetostat in combination with darolutamide or abiraterone. Phase II is designed to further evaluate the efficacy and safety of tulmimetostat in combination with darolutamide compared with darolutamide alone in participants with mHSPC.",
    "siti": [
     {
@@ -18391,7 +18385,7 @@
    "interventi": [
     "None, this is a non-interventional observational study"
    ],
-   "aggiornato_registro": "2026-11-30",
+   "aggiornato_registro": "2026-12-08",
    "descrizione_originale": "The goal of this international observational study is to evaluate long-term disease outcomes and treatment safety in people with Alzheimer's disease (PwAD), by collecting real-world data from routine clinical practice across global clinical centers.\n\nThe InRAD Registry Observational Study has several aims:\n\n* To collect medical information for many years from a large group of people with Alzheimer's disease. This will be used for research, which will support improved understanding about the disease.\n* To enable researchers to look at the effectiveness, usefulness and safety of treatments for Alzheimer's disease.\n* To enable researchers to answer similar research questions and compare results in many different areas of the world.\n\nPeople with Alzheimer's disease who meet the eligibility criteria and agree to participate in the Study will be asked to visit their doctor (e.g. psychiatrist, geriatrician, or neurologist) at least once a year, or as frequently as is needed for their care. During or after their appointments they may be offered assessments, tests, medications, and treatments as determined by their doctor and their team. This is an observational data collection.",
    "siti": [
     {
@@ -18491,55 +18485,6 @@
    "titolo_it": "Farmaco per sclerosi multipla: Remibrutinib (blinded)",
    "sintesi_it": "Studio di fase 3 che valuta un farmaco (Remibrutinib (blinded)) in persone con sclerosi multipla. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 1275 partecipanti.",
    "intervento_it": "Farmaco (Remibrutinib (blinded))",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
-   "id": "NCT07252739",
-   "id_secondari": [
-    "2025-521939-36-00"
-   ],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT07252739",
-   "titolo_originale": "KEYMAKER-U01 Substudy 01J: A Study of Pembrolizumab Plus MK-1084 in Participants With Non-Small Cell Lung Cancer (NSCLC) With Kirsten Rat Sarcoma Viral Oncogene Homolog (KRAS) G12C Mutations (MK-3475-01J/KEYMAKER-U01J)",
-   "macrogruppi": [
-    "parkinson",
-    "invecchiamento"
-   ],
-   "condizioni": [
-    "Malignant Neoplasm"
-   ],
-   "tipo": "interventistico",
-   "fase": "Fase 2",
-   "stato": "In reclutamento",
-   "eta_min": 18.0,
-   "eta_max": null,
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "interventi": [
-    "MK-1084",
-    "Pembrolizumab",
-    "Cetuximab",
-    "Sacituzumab tirumotecan (sac-TMT)",
-    "Rescue medication"
-   ],
-   "aggiornato_registro": "2026-11-10",
-   "descrizione_originale": "Researchers want to learn if using a study medicine called MK-1084 can help treat Non-Small Cell Lung Cancer (NSCLC). MK-1084 is a type of treatment called targeted therapy for the Kirsten rat sarcoma viral oncogene homolog (KRAS) G12C gene change. The goal of this study is to learn about the safety of MK-1084 and to learn how many people have the cancer get smaller or go away during the study treatment.",
-   "siti": [
-    {
-     "nome": "Fondazione IRCCS Istituto Nazionale Dei Tumori ( Site 0175)",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Farmaco per malattia di Parkinson: MK-1084",
-   "sintesi_it": "Studio di fase 2 che valuta un farmaco (MK-1084) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. I partecipanti non sanno a quale gruppo appartengono. In totale lo studio prevede circa 140 partecipanti.",
-   "intervento_it": "Farmaco (MK-1084)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
