@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-08T14:12+00:00",
+ "generato_il": "2026-12-09T16:22+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -1335,51 +1335,9 @@
     "Capecitabine",
     "Liposomal doxorubicin"
    ],
-   "aggiornato_registro": "2026-10-13",
-   "descrizione_originale": "The purpose of this study is to compare sacituzumab tirumotecan as a single agent, and in combination with pembrolizumab, versus Treatment of Physician's Choice (TPC) in participants with hormone receptor positive/human epidermal growth factor receptor-2 negative (HR+/HER2-) unresectable locally advanced, or metastatic, breast cancer.\n\nThe primary hypotheses are that sacituzumab tirumotecan as a single agent and sacituzumab tirumotecan plus pembrolizumab are superior to TPC with respect to progression-free survival (PFS) per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST 1.1) by blinded independent central review (BICR) in all participants.",
+   "aggiornato_registro": "2026-12-09",
+   "descrizione_originale": "The purpose of this study is to compare sacituzumab tirumotecan as a single agent, and in combination with pembrolizumab, versus Treatment of Physician's Choice (TPC) in participants with hormone receptor positive/human epidermal growth factor receptor-2 negative (HR+/HER2-) unresectable locally advanced, or metastatic, breast cancer.\n\nThe primary hypotheses are that sacituzumab tirumotecan as a single agent and sacituzumab tirumotecan plus pembrolizumab are superior to TPC with respect to progression-free survival (PFS) per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST 1.1) by blinded independent central review (BICR) in all participants and in participants with programmed cell death ligand 1 (PD-L1) at combined positive score (CPS) ≥1 tumors.",
    "siti": [
-    {
-     "nome": "Fondazione Policlinico Universitario Agostino Gemelli IRCCS - Università Cattolica del Sacro Cuore ( Site 1477)",
-     "citta": "Roma",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": {
-      "nome": "Study Coordinator",
-      "ruolo": "Referente dello studio",
-      "telefono": "+3930156318",
-      "email": null,
-      "origine": "registro"
-     },
-     "responsabile": null
-    },
-    {
-     "nome": "Fondazione IRCCS Istituto Nazionale dei Tumori-Struttura Complessa Oncologia Medica 1 ( Site 1472)",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": {
-      "nome": "Study Coordinator",
-      "ruolo": "Referente dello studio",
-      "telefono": "+390223902849",
-      "email": null,
-      "origine": "registro"
-     },
-     "responsabile": null
-    },
-    {
-     "nome": "Ospedale San Raffaele-Oncologia Medica ( Site 1471)",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": {
-      "nome": "Study Coordinator",
-      "ruolo": "Referente dello studio",
-      "telefono": "+390226436530",
-      "email": null,
-      "origine": "registro"
-     },
-     "responsabile": null
-    },
     {
      "nome": "Istituto Clinico Humanitas ( Site 1476)",
      "citta": "Rozzano",
@@ -1405,7 +1363,7 @@
    ],
    "placebo": false,
    "titolo_it": "Farmaco per malattia di Parkinson: Sacituzumab tirumotecan",
-   "sintesi_it": "Studio di fase 3 che valuta un farmaco (Sacituzumab tirumotecan) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 1200 partecipanti.",
+   "sintesi_it": "Studio di fase 3 che valuta un farmaco (Sacituzumab tirumotecan) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 1320 partecipanti.",
    "intervento_it": "Farmaco (Sacituzumab tirumotecan)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
@@ -1943,7 +1901,7 @@
     "Rescue Medications",
     "HER3-DXd"
    ],
-   "aggiornato_registro": "2026-12-04",
+   "aggiornato_registro": "2026-12-09",
    "descrizione_originale": "This is a phase 1/2 multicenter, open-label umbrella platform study that will evaluate the safety and efficacy of sacituzumab tirumotecan (MK-2870) plus paclitaxel versus ramucirumab plus paclitaxel, and patritumab deruxtecan (HER3-DXd) plus ramucirumab versus ramucirumab plus paclitaxel for the treatment of participants with advanced or metastatic gastric adenocarcinoma, gastroesophageal junction (GEJ) adenocarcinoma, or esophageal adenocarcinoma who have failed 1 prior line of therapy. This is an estimation study, and no formal hypothesis testing will be performed.",
    "siti": [
     {
@@ -4693,7 +4651,7 @@
     "Intensive Physical Activity Intervention",
     "Control"
    ],
-   "aggiornato_registro": "2026-11-25",
+   "aggiornato_registro": "2026-12-09",
    "descrizione_originale": "This 2x2 factorial, randomized, controlled pilot study aims to identify a specific microbiota pattern, which could constitute a biomarker of Parkinson's disease, and to evaluate whether specific pathotypes can be associated with different stages of the disease; furthermore, the investigators are committed to evaluating how and to what extent the changes induced by a personalized nutritional intervention combined with physical exercise affect the symptoms and quality of life of patients.",
    "siti": [
     {
@@ -11807,7 +11765,7 @@
     "parkinson"
    ],
    "condizioni": [
-    "Early Parkinson Disease, Idiopathic Parkinson Disease, Parkinson Disease, Idiopathic, Parkinson, Parkinson's disease"
+    "Parkinson's disease, Parkinson Disease, Idiopathic, Parkinson, Early Parkinson Disease, Idiopathic Parkinson Disease"
    ],
    "tipo": "interventistico",
    "fase": "Therapeutic exploratory (Phase II)",
@@ -11816,9 +11774,9 @@
    "eta_max": null,
    "sponsor": "Neuron23 Inc.",
    "interventi": [
-    "Placebo NEU-411 maleate, NEU-411"
+    "NEU-411, Placebo NEU-411 maleate"
    ],
-   "aggiornato_registro": "11/11/2026",
+   "aggiornato_registro": "08/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -12804,7 +12762,7 @@
    "interventi": [
     "KarX-EC, KarXT, KarXT, KarX-EC, KarXT, KarXT, KarX-EC, KarX-EC"
    ],
-   "aggiornato_registro": "02/12/2026",
+   "aggiornato_registro": "08/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -17698,7 +17656,7 @@
     "Prasinezumab",
     "Sodium Chloride"
    ],
-   "aggiornato_registro": "2026-10-23",
+   "aggiornato_registro": "2026-12-09",
    "descrizione_originale": "This is a proof-of-concept trial to investigate the efficacy of prasinezumab to slow or prevent cognitive decline in people with Parkinson's disease carrying a severe mutation in the GBA (glucocerebrosidase) gene. The duration of the intervention per patient will be 104 weeks with monthly infusions. The investigators plan to enroll 120 participants (60 participants per treatment arm). This study will be conducted across Europe in the following countries: France, Germany, Italy, Luxembourg, Spain, Sweden, UK.",
    "siti": [
     {
@@ -19384,6 +19342,49 @@
    "testo_generato": "regole"
   },
   {
+   "id": "NCT07514858",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07514858",
+   "titolo_originale": "A Trial Investigating Lu AF28996 in Adults With Parkinson's Disease Who Have Motor Fluctuations",
+   "macrogruppi": [
+    "parkinson"
+   ],
+   "condizioni": [
+    "Parkinson's Disease"
+   ],
+   "tipo": "interventistico",
+   "fase": "Fase 2",
+   "stato": "In reclutamento",
+   "eta_min": 40.0,
+   "eta_max": 85.0,
+   "sponsor": "H. Lundbeck A/S",
+   "interventi": [
+    "Lu AF28996",
+    "Placebo"
+   ],
+   "aggiornato_registro": "2026-12-09",
+   "descrizione_originale": "This trial will evaluate the effects of Lu AF28996 in adults with Parkinson's disease (PD) experiencing motor fluctuations despite optimized non-invasive symptomatic treatment. These are individuals with PD who take medications to control movement symptoms, such as slowness, stiffness, and tremor, but still experience periods of time when their medication does not adequately control their motor symptoms. Some may also experience dyskinesia (other type of involuntary movements) as a side effect of their PD medications. The main goal of the trial is to learn whether adding Lu AF28996 to participants' optimized PD medications will help extending the time they spend with their movement symptoms being well-controlled and without bothersome dyskinesia.",
+   "siti": [
+    {
+     "nome": "Universita degli Studi Di Brescia-Azienda Socio Sanitaria Territoriale degli Spedali Civili di Br...",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": true,
+   "titolo_it": "Farmaco per malattia di Parkinson: Lu AF28996",
+   "sintesi_it": "Studio di fase 2 che valuta un farmaco (Lu AF28996) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 150 partecipanti.",
+   "intervento_it": "Farmaco (Lu AF28996)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "NCT07582770",
    "id_secondari": [],
    "fonti": [
@@ -20297,6 +20298,58 @@
    "titolo_it": "Dispositivo medico per demenza o declino cognitivo: BloodCellDx-AD",
    "sintesi_it": "Studio che valuta un dispositivo medico (BloodCellDx-AD) in persone con demenza o declino cognitivo. In totale lo studio prevede circa 100 partecipanti.",
    "intervento_it": "Dispositivo medico (BloodCellDx-AD)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT07983534",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07983534",
+   "titolo_originale": "SmartAnkle - RedBlue: Modular System for the Assessment and Treatment of the Ankle Joint in Post-stroke Patients",
+   "macrogruppi": [
+    "ictus"
+   ],
+   "condizioni": [
+    "Stroke",
+    "Stroke and Healthy Subjects"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "In reclutamento",
+   "eta_min": 18.0,
+   "eta_max": 80.0,
+   "sponsor": "University of Modena and Reggio Emilia",
+   "interventi": [
+    "Robotic-assisted ankle rehabilitation device",
+    "Standard Care (Treatment as Usual)"
+   ],
+   "aggiornato_registro": "2026-12-09",
+   "descrizione_originale": "Stroke is a leading cause of death and disability worldwide and the main cause of disability in older adults. When involving the lower limbs, it often leads to muscle weakness and spasticity, impairing gait, a key predictor of social participation. Incomplete recovery may therefore reduce quality of life and hinder social reintegration.\n\nRehabilitation should target ankle joint function, which is essential for postural control. However, conventional therapy is often limited by time and resource constraints, reducing treatment intensity. Robotic devices may overcome these limitations by enabling high-intensity, high-frequency rehabilitation, particularly important in the early post-stroke phase when neuroplasticity is enhanced.\n\nThe SmartAnkle-RedBlue is an automated ankle mobilization device developed by CNR ICMATE, designed to support early rehabilitation and to assess outcomes through MRI and EEG.\n\nThis study aims to evaluate the effectiveness of a targeted ankle rehabilitation program using SmartAnkle-RedBlue compared to conventional treatment. Outcomes will be assessed clinically (Phase 1) and neurophysiologically (Phase 2).\n\nPatients in the subacute (≤3 months) and chronic phases post-stroke will be recruited from three Italian centers. Subacute patients will receive either robotic rehabilitation with SmartAnkle-Blue in addition to standard care (experimental group) or standard rehabilitation alone (control group 1). After rehabilitation, a subgroup of subacute patients,",
+   "siti": [
+    {
+     "nome": "Fondazione Don Carlo Gnocchi - Centro Santa Maria della Provvidenza",
+     "citta": "Roma",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Azienda Ospedaliera Universitaria Pisana (AOUP)",
+     "citta": "Pisa",
+     "regione": "Toscana",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": false,
+   "titolo_it": "Dispositivo medico per ictus: Robotic-assisted ankle rehabilitation device",
+   "sintesi_it": "Studio che valuta un dispositivo medico (Robotic-assisted ankle rehabilitation device) in persone con ictus. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 87 partecipanti.",
+   "intervento_it": "Dispositivo medico (Robotic-assisted ankle rehabilitation device)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   }
