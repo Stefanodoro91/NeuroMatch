@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-09T16:22+00:00",
+ "generato_il": "2026-12-10T17:58+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -1301,70 +1301,6 @@
    "titolo_it": "Studio osservazionale su persone con sclerosi multipla",
    "sintesi_it": "Studio osservazionale su persone con sclerosi multipla: raccoglie dati nel tempo (visite, esami, questionari) e non prevede trattamenti sperimentali. In totale lo studio prevede circa 30 partecipanti.",
    "intervento_it": null,
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
-   "id": "NCT06312176",
-   "id_secondari": [
-    "2023-504918-29-00"
-   ],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT06312176",
-   "titolo_originale": "A Study of Sacituzumab Tirumotecan (MK-2870) as a Single Agent and in Combination With Pembrolizumab (MK-3475) Versus Treatment of Physician's Choice in Participants With HR+/HER2- Unresectable Locally Advanced or Metastatic Breast Cancer (MK-2870-010)",
-   "macrogruppi": [
-    "parkinson",
-    "invecchiamento"
-   ],
-   "condizioni": [
-    "Breast Neoplasms"
-   ],
-   "tipo": "interventistico",
-   "fase": "Fase 3",
-   "stato": "In reclutamento",
-   "eta_min": 18.0,
-   "eta_max": null,
-   "sponsor": "Merck Sharp & Dohme LLC",
-   "interventi": [
-    "Sacituzumab tirumotecan",
-    "Pembrolizumab",
-    "Paclitaxel",
-    "Nab-paclitaxel",
-    "Capecitabine",
-    "Liposomal doxorubicin"
-   ],
-   "aggiornato_registro": "2026-12-09",
-   "descrizione_originale": "The purpose of this study is to compare sacituzumab tirumotecan as a single agent, and in combination with pembrolizumab, versus Treatment of Physician's Choice (TPC) in participants with hormone receptor positive/human epidermal growth factor receptor-2 negative (HR+/HER2-) unresectable locally advanced, or metastatic, breast cancer.\n\nThe primary hypotheses are that sacituzumab tirumotecan as a single agent and sacituzumab tirumotecan plus pembrolizumab are superior to TPC with respect to progression-free survival (PFS) per Response Evaluation Criteria in Solid Tumors version 1.1 (RECIST 1.1) by blinded independent central review (BICR) in all participants and in participants with programmed cell death ligand 1 (PD-L1) at combined positive score (CPS) ≥1 tumors.",
-   "siti": [
-    {
-     "nome": "Istituto Clinico Humanitas ( Site 1476)",
-     "citta": "Rozzano",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": {
-      "nome": "Study Coordinator",
-      "ruolo": "Referente dello studio",
-      "telefono": "+390282244080",
-      "email": null,
-      "origine": "registro"
-     },
-     "responsabile": null
-    },
-    {
-     "nome": "Istituto Europeo di Oncologia IRCCS-Divisione di Senologia Medica ( Site 1475)",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Farmaco per malattia di Parkinson: Sacituzumab tirumotecan",
-   "sintesi_it": "Studio di fase 3 che valuta un farmaco (Sacituzumab tirumotecan) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 1320 partecipanti.",
-   "intervento_it": "Farmaco (Sacituzumab tirumotecan)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -6278,10 +6214,10 @@
      "regione": "Lazio",
      "partner": false,
      "contatto": {
-      "nome": "Vincenzo Dr Di Lazzaro",
+      "nome": "Francesco Dr Motolese",
       "ruolo": "Referente dello studio",
-      "telefono": "+39 06 22541 1220",
-      "email": "v.dilazzaro@policlinicocampus.it",
+      "telefono": "+39 06 22541 1447",
+      "email": "f.motolese@policlinicocampus.it",
       "origine": "registro"
      },
      "responsabile": "Vincenzo Di Lazzaro"
@@ -6347,6 +6283,69 @@
    "titolo_it": "Studio osservazionale su persone con demenza o declino cognitivo",
    "sintesi_it": "Studio osservazionale su persone con demenza o declino cognitivo: raccoglie dati nel tempo (visite, esami, questionari) e non prevede trattamenti sperimentali. In totale lo studio prevede circa 265 partecipanti.",
    "intervento_it": null,
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT07552818",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07552818",
+   "titolo_originale": "Neuroprotection in Acute Cerebral Ischemia II",
+   "macrogruppi": [
+    "ictus"
+   ],
+   "condizioni": [
+    "Acute Ischemic Stroke"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "In reclutamento",
+   "eta_min": 18.0,
+   "eta_max": null,
+   "sponsor": "IGEA",
+   "interventi": [
+    "Treatment with the I-NIC medical device for neuroprotection",
+    "Treatment with I-NIC sham device"
+   ],
+   "aggiornato_registro": "2026-12-10",
+   "descrizione_originale": "The goal of this clinical trial is to evaluate whether low-frequency, low-intensity transcranial magnetic stimulation (ELF-MF), delivered by the I-NIC medical device, is effective and safe in treating patients with acute ischemic stroke.\n\nThe study aims to answer the following questions:\n\nDoes ELF-MF stimulation with the I-NIC device improve outcomes in patients with acute cerebral ischemia? Is the treatment safe and well tolerated?\n\nResearchers will compare the I-NIC device to a placebo device (identical in appearance but without active stimulation), both in addition to standard care, to determine its effectiveness.\n\nParticipants will:\n\n* Be randomly assigned to receive either standard care plus I-NIC treatment or standard care plus a placebo device\n* Start treatment within 48 hours of symptom onset\n* Receive daily treatment sessions of 120 minutes for 5 consecutive days\n* Undergo clinical and neurological evaluations at baseline, 7 days, and 90 days (the 90-day visit may be conducted remotely)\n* Provide clinical and demographic data during the study\n\nThis is a phase 3, multicenter, randomized, double-blind, placebo-controlled study involving 364 patients across 14 centers in Italy, with a total study duration of 3 months per participant.",
+   "siti": [
+    {
+     "nome": "Azienda Ospedaliero-Universitaria Policlinico Umberto I, Unità Trattamento Neurovascolare",
+     "citta": "Roma",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": {
+      "nome": "Danilo Toni",
+      "ruolo": "Referente dello studio",
+      "telefono": "+39 06 49979529",
+      "email": "danilo.toni@uniroma1.it",
+      "origine": "registro"
+     },
+     "responsabile": "Danilo Toni"
+    },
+    {
+     "nome": "Policlinico Universitario Campus Biomedico",
+     "citta": "Roma",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": {
+      "nome": "Vincenzo Di Lazzaro",
+      "ruolo": "Referente dello studio",
+      "telefono": null,
+      "email": "v.dilazzaro@policlinicocampus.it",
+      "origine": "registro"
+     },
+     "responsabile": "Vincenzo Di Lazzaro"
+    }
+   ],
+   "placebo": true,
+   "titolo_it": "Dispositivo medico per ictus: Treatment with the I-NIC medical device for neuroprotection",
+   "sintesi_it": "Studio che valuta un dispositivo medico (Treatment with the I-NIC medical device for neuroprotection) in persone con ictus. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve una procedura simulata, senza effetto. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 364 partecipanti.",
+   "intervento_it": "Dispositivo medico (Treatment with the I-NIC medical device for neuroprotection)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -10314,7 +10313,7 @@
    "interventi": [
     "MEDICINAL CHARCOAL\r, LOU064, Placebo to Remibrutinib (LOU064) 100 mg film-coated tablet, COLESTYRAMINE\r, Placebo to teriflunomide 14 mg capsule, hard, TERIFLUNOMIDE"
    ],
-   "aggiornato_registro": "07/12/2026",
+   "aggiornato_registro": "09/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13722,9 +13721,9 @@
    "eta_max": null,
    "sponsor": "Sanofi-Aventis Recherche & Developpement",
    "interventi": [
-    "Matched placebo for comparator teriflunomide, Matched placebo for test product frexalimab, Frexalimab, COLESTYRAMINE\r, AUBAGIO 14 mg film-coated tablets"
+    "COLESTYRAMINE\r, AUBAGIO 14 mg film-coated tablets, Matched placebo for test product frexalimab, Matched placebo for comparator teriflunomide, Frexalimab"
    ],
-   "aggiornato_registro": "05/11/2026",
+   "aggiornato_registro": "09/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
