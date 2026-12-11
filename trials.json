@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-10T17:58+00:00",
+ "generato_il": "2026-12-11T19:19+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -2773,55 +2773,6 @@
    "titolo_it": "Intervento per ictus: Real Visual-Vestibuar Rehabilitation",
    "sintesi_it": "Studio che valuta un intervento (Real Visual-Vestibuar Rehabilitation) in persone con ictus. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve una procedura simulata, senza effetto. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 38 partecipanti.",
    "intervento_it": "Intervento (Real Visual-Vestibuar Rehabilitation)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
-   "id": "NCT06805318",
-   "id_secondari": [],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT06805318",
-   "titolo_originale": "Feasibility of a Vocational Rehabilitation Intervention for Job Retention in Workers With MS-RiaLSM Intervention Project",
-   "macrogruppi": [
-    "sm"
-   ],
-   "condizioni": [
-    "Multiple Sclerosis",
-    "Vocational Rehabilitation"
-   ],
-   "tipo": "interventistico",
-   "fase": null,
-   "stato": "In reclutamento",
-   "eta_min": 18.0,
-   "eta_max": null,
-   "sponsor": "Fondazione Italiana Sclerosi Multipla",
-   "interventi": [
-    "Vocational Rehabilitation intervention for pwMS"
-   ],
-   "aggiornato_registro": "2025-06-17",
-   "descrizione_originale": "Multiple sclerosis (MS) is an autoimmune demyelinating disease of the central nervous system with both inflammatory and degenerative characteristics that affects approximately 136,000 people in Italy. The highest incidence of disease onset occurs between the ages of 20 and 40, which corresponds to the most productive period of a person's life. For this reason, one of the main social consequences of MS is the reduction or abandonment of work activity, which often begins in the early stages of the disease. Vocational Rehabilitation (VR) interventions, as reported in the literature, are used to manage and reduce work-related difficulties. The goal of VR is to enable individuals who experience difficulties in performing work activities to access, find, and maintain employment. This approach is characterized by its multi-professional and multidimensional nature, involving different types of interventions carried out by various professionals in diverse settings.\n\nThe overall aim of the project is to define a Vocational Rehabilitation (VR) protocol to reduce work-related challenges and promote job retention for workers with MS within the Italian healthcare and social context. The intervention will be organised into three different areas: rehabilitation, reasonable accommodation and education. Participants will receive any of the three interventions or a combination of these. The study will involve a multidisciplinary team of doctors (e.g. neurologist, physiatrist), psychologists, oc",
-   "siti": [
-    {
-     "nome": "IRCCS Fondazione Santa Lucia",
-     "citta": "Rome",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": {
-      "nome": "Maria Grazia Grasso, PhD",
-      "ruolo": "Referente dello studio",
-      "telefono": "+39 0651501920",
-      "email": "mg.grasso@hsantalucia.it",
-      "origine": "registro"
-     },
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Programma riabilitativo o comportamentale per sclerosi multipla: Vocational Rehabilitation intervention for pwMS",
-   "sintesi_it": "Studio che valuta un programma riabilitativo o comportamentale (Vocational Rehabilitation intervention for pwMS) in persone con sclerosi multipla. In totale lo studio prevede circa 30 partecipanti.",
-   "intervento_it": "Programma riabilitativo o comportamentale (Vocational Rehabilitation intervention for pwMS)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -11367,7 +11318,7 @@
    "interventi": [
     "ITI-1284, ITI-1284 placebo tablets are yellow to off-yellow-cream, circular, freeze-dried units, debossed with a diamond matching the active tablets. The placebo matches both the 10 mg and 20 mg active tablet., ITI-1284"
    ],
-   "aggiornato_registro": "20/08/2026",
+   "aggiornato_registro": "10/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13557,7 +13508,7 @@
    "interventi": [
     "Orelabrutinib, Placebo tablets match with that of orelabrutinib (ICP-022) tablets in appearance, shape, size, and weight."
    ],
-   "aggiornato_registro": "07/12/2026",
+   "aggiornato_registro": "10/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -19450,7 +19401,7 @@
     "Pridopidine",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-12-04",
+   "aggiornato_registro": "2026-12-11",
    "descrizione_originale": "The goal of this clinical trial is to learn if pridopidine can slow the clinical decline of Huntington's Disease (HD) in adult participants. It will also inform about the safety of pridopidine.\n\nThe main questions the study aims to answer are:\n\nDoes pridopidine slow the overall worsening of HD over 1 year? Does pridopidine slow the worsening of specific aspects of HD over 1 year, namely the clinical progression, the ability to perform daily life activities (functional capacity), the mind's ability to process information (cognition), working of the muscles (motor function), and quality of life?\n\nResearchers will compare the drug pridopidine to a placebo (a look-alike substance that contains no drug) to see if pridopidine works better than placebo to treat HD. During the first year of the study, participants will have the same chance to receive either pridopidine or placebo.\n\nParticipants will:\n\nTake 1 pridopidine or placebo capsule twice daily for 12 months. Visit the clinic 6 times within 1 year for checkups and tests.\n\nAll participants who complete this 1-year placebo-controlled study period will roll over into an additional 2-year study period during which all participants will receive pridopidine treatment, including participants who had received placebo during the first year. During this additional 2-year treatment period participants will visit the clinic a total of 6 times for checkups and tests.",
    "siti": [
     {
