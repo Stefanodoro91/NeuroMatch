@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-18T09:25+00:00",
+ "generato_il": "2026-12-19T09:03+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -4675,6 +4675,56 @@
    "testo_generato": "regole"
   },
   {
+   "id": "NCT07224178",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07224178",
+   "titolo_originale": "Left Atrial Strain and Cryptogenic Stroke",
+   "macrogruppi": [
+    "ictus"
+   ],
+   "condizioni": [
+    "Ischemic Stroke, Cryptogenic",
+    "Ischemic Stroke, Embolic",
+    "Hemorrhagic Stroke",
+    "Embolic Stroke of Undetermined Source",
+    "Recurrent Ischemic Stroke"
+   ],
+   "tipo": "osservazionale",
+   "fase": null,
+   "stato": "In reclutamento",
+   "eta_min": 18.0,
+   "eta_max": null,
+   "sponsor": "University of Pittsburgh",
+   "interventi": [],
+   "aggiornato_registro": "2026-12-18",
+   "descrizione_originale": "Cryptogenic stroke is a type of stroke in which the cause of the blood clot cannot be identified, leaving many patients without a clear treatment plan and at high risk for another stroke. Current medical guidelines recommend blood-thinning medication (anticoagulation) only when atrial fibrillation (AF) -an irregular heart rhythm- can be documented. However, AF may occur silently and remain undetected. Long term implantable (placed invasively under the skin) devices may be needed to capture these episodes.\n\nAF is known to develop from disease of the left atrium, the upper chamber of the heart that receives blood from the lungs. When the left atrium does not contract normally, blood flow may slow down, increasing the risk of clot formation. Nowadays, the left atrial (LA) function can be quantified precisely using a noninvasive ultrasound technique called strain imaging.\n\nThis study aims to determine whether reduced LA function is associated with cryptogenic stroke and its recurrence even when AF is not observed. If such an association is confirmed, LA strain could serve as a new biomarker to identify patients at risk, earlier than the development of overt AF, enhance preventive measures to reduce recurrent strokes. Because echocardiographic strain imaging is safe, cost-effective, and widely available, it may become an important tool for improving care in this high-risk population.",
+   "siti": [
+    {
+     "nome": "University of Siena",
+     "citta": "Siena",
+     "regione": "Toscana",
+     "partner": false,
+     "contatto": {
+      "nome": "Matteo Cameli, MD",
+      "ruolo": "Referente dello studio",
+      "telefono": "+39 0577585377",
+      "email": "matteo.cameli@unisi.it",
+      "origine": "registro"
+     },
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Studio osservazionale su persone con ictus",
+   "sintesi_it": "Studio osservazionale su persone con ictus: raccoglie dati nel tempo (visite, esami, questionari) e non prevede trattamenti sperimentali. In totale lo studio prevede circa 900 partecipanti.",
+   "intervento_it": null,
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "NCT07233941",
    "id_secondari": [],
    "fonti": [
@@ -5338,86 +5388,6 @@
    "titolo_it": "Farmaco per SLA: Pridopidine",
    "sintesi_it": "Studio di fase 3 che valuta un farmaco (Pridopidine) in persone con SLA. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 500 partecipanti.",
    "intervento_it": "Farmaco (Pridopidine)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
-   "id": "NCT07325292",
-   "id_secondari": [],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT07325292",
-   "titolo_originale": "Non-inferiority Study of Frexalimab Subcutaneous Administration Compared to Intravenous Administration in Adult Participants With Multiple Sclerosis",
-   "macrogruppi": [
-    "sm"
-   ],
-   "condizioni": [
-    "Multiple Sclerosis"
-   ],
-   "tipo": "interventistico",
-   "fase": "Fase 3",
-   "stato": "In reclutamento",
-   "eta_min": 18.0,
-   "eta_max": 60.0,
-   "sponsor": "Sanofi",
-   "interventi": [
-    "Frexalimab",
-    "Frexalimab",
-    "MRI contrast-enhancing preparations"
-   ],
-   "aggiornato_registro": "2026-11-30",
-   "descrizione_originale": "This is a randomized, open-label, parallel, Phase 3 study with 2-arms for treatment.\n\nThe purpose of this study is to evaluate SC administration of frexalimab every 4 weeks (q4w) compared to IV administration of frexalimab q4w in male and female participants with RMS and nrSPMS (aged 18 to 60 years at the time of enrollment). People diagnosed with MS are eligible for enrollment as long as they meet all the inclusion criteria and none of the exclusion criteria.\n\nStudy details include:\n\nThe study intervention duration will be 48 weeks (12 months) for Parts A and B combined. Optional Part C will last until the initiation of a long term safety study for Frexalimab.The follow up duration after the end of study intervention (in case of discontinuation) will be 6 months.\n\nThe number of scheduled visits (Parts A and B) will be 17 for participants receiving frexalimab SC or IV, with an on-site visit frequency of every month between Week 4 and Week 24 in Part A, then every 1 to 3 months in Part B, then every 6 months in Part C. Participants discontinuing treatment before the End of Study will have an additional 3 follow-up visits.",
-   "siti": [
-    {
-     "nome": "Fondazione Policlinico Universitario Campus Bio-Medico Site Number : 3800038",
-     "citta": "Roma",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": {
-      "nome": "Felice Altieri",
-      "ruolo": "Referente dello studio",
-      "telefono": null,
-      "email": "felice.altieri@policlinicocampus.it",
-      "origine": "registro"
-     },
-     "responsabile": "Fioravante Capone, Dr."
-    },
-    {
-     "nome": "Azienda Ospedaliera San Camillo Forlanini Site Number : 3800001",
-     "citta": "Roma",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": {
-      "nome": null,
-      "ruolo": "Referente dello studio",
-      "telefono": "0039 06 58704272",
-      "email": "CGasperini@scamilloforlanini.rm.it",
-      "origine": "registro"
-     },
-     "responsabile": "Claudio Gasperini, Prof."
-    },
-    {
-     "nome": "Investigational Site Number : 3800016",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Investigational Site Number : 3800036",
-     "citta": "Rozzano",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Farmaco per sclerosi multipla: Frexalimab",
-   "sintesi_it": "Studio di fase 3 che valuta un farmaco (Frexalimab) in persone con sclerosi multipla. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 160 partecipanti.",
-   "intervento_it": "Farmaco (Frexalimab)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -15599,7 +15569,7 @@
     "ITI-1284",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-12-04",
+   "aggiornato_registro": "2026-12-18",
    "descrizione_originale": "This is a multicenter, randomized, double-blind, parallel-group, placebo-controlled, flexible-dose study evaluating the efficacy, safety, and tolerability of ITI-1284 compared with placebo in the treatment of psychosis in patients with AD.",
    "siti": [
     {
@@ -17974,6 +17944,88 @@
    "testo_generato": "regole"
   },
   {
+   "id": "NCT07177352",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07177352",
+   "titolo_originale": "Screening Study to Determine Individuals With Potential Trial Eligibility for Alzheimer's Disease Studies",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Alzheimers Disease"
+   ],
+   "tipo": "interventistico",
+   "fase": "Fase 3",
+   "stato": "In reclutamento",
+   "eta_min": 50.0,
+   "eta_max": 90.0,
+   "sponsor": "Hoffmann-La Roche",
+   "interventi": [
+    "No Intervention"
+   ],
+   "aggiornato_registro": "2026-12-18",
+   "descrizione_originale": "This study is a pre-screening process used to assess participants' potential eligibility for Roche interventional Alzheimer's disease studies.",
+   "siti": [
+    {
+     "nome": "Policlinico Universitario Agostino Gemelli",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Fondazione Santa Lucia IRCCS",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Umberto I Policlinico di Roma-Università di Roma La Sapienza",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Ospedale Isola Tiberina - Gemelli Isola",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Asst Degli Spedali Civili Di Brescia",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "IRCCS Ospedale San Raffaele",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": false,
+   "titolo_it": "Intervento per demenza o declino cognitivo: No Intervention",
+   "sintesi_it": "Studio di fase 3 che valuta un intervento (No Intervention) in persone con demenza o declino cognitivo. In totale lo studio prevede circa 80000 partecipanti.",
+   "intervento_it": "Intervento (No Intervention)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "NCT07190300",
    "id_secondari": [
     "2025-521873-15-00"
@@ -18227,7 +18279,7 @@
    "interventi": [
     "None, this is a non-interventional observational study"
    ],
-   "aggiornato_registro": "2026-12-15",
+   "aggiornato_registro": "2026-12-18",
    "descrizione_originale": "The goal of this international observational study is to evaluate long-term disease outcomes and treatment safety in people with Alzheimer's disease (PwAD), by collecting real-world data from routine clinical practice across global clinical centers.\n\nThe InRAD Registry Observational Study has several aims:\n\n* To collect medical information for many years from a large group of people with Alzheimer's disease. This will be used for research, which will support improved understanding about the disease.\n* To enable researchers to look at the effectiveness, usefulness and safety of treatments for Alzheimer's disease.\n* To enable researchers to answer similar research questions and compare results in many different areas of the world.\n\nPeople with Alzheimer's disease who meet the eligibility criteria and agree to participate in the Study will be asked to visit their doctor (e.g. psychiatrist, geriatrician, or neurologist) at least once a year, or as frequently as is needed for their care. During or after their appointments they may be offered assessments, tests, medications, and treatments as determined by their doctor and their team. This is an observational data collection.",
    "siti": [
     {
@@ -18446,7 +18498,7 @@
     "Ocrelizumab",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-10-07",
+   "aggiornato_registro": "2026-12-18",
    "descrizione_originale": "The main purpose of this study is to assess the efficacy of RO7268489 in adults with progressive multiple sclerosis (PMS) receiving ocrelizumab. After the end of the double-blind period, an open-label (OL) extension may allow eligible participants to receive open-label RO7268489.",
    "siti": [
     {
@@ -20121,7 +20173,7 @@
     "sham iTBS-tACS + real tTIS",
     "sham iTBS-tACS + sham tTIS"
    ],
-   "aggiornato_registro": "2026-12-04",
+   "aggiornato_registro": "2026-12-18",
    "descrizione_originale": "This study aims to develop a new, non-invasive brain stimulation approach to help improve memory in people with Mild Cognitive Impairment (MCI) or early-stage Alzheimer's disease.\n\nMemory problems are among the earliest symptoms of Alzheimer's disease. At these early stages, the brain still has the ability to adapt and reorganize, making it a promising time to explore new treatments that may help preserve memory and slow cognitive decline.\n\nThe study will combine different types of non-invasive brain stimulation to target two brain areas involved in memory: the precuneus, which is part of a network connecting different brain regions, and the hippocampus, which plays a key role in forming and retrieving memories. By stimulating these areas in a coordinated way, this study aims to strengthen communication between them and improve memory performance.\n\nA total of 35 participants will take part in the study. Each participant will receive different combinations of active and sham (placebo-like) stimulation, allowing researchers to compare their effects. The stimulation will be personalized using individual brain scans and brain activity recordings.\n\nMemory will be assessed using a task in which participants learn and recall associations between faces and names. Researchers will also examine how quickly participants retrieve information and whether individual brain responses can help predict treatment effects.\n\nThe ultimate goal is to determine whether combining brain stimulation te",
    "siti": [
     {
