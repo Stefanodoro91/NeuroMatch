@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-21T10:23+00:00",
+ "generato_il": "2026-12-22T10:01+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -7816,7 +7816,7 @@
    "interventi": [
     ""
    ],
-   "aggiornato_registro": "16/12/2026",
+   "aggiornato_registro": "21/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13730,64 +13730,6 @@
    "testo_generato": "regole"
   },
   {
-   "id": "2026-526634-46-00",
-   "id_secondari": [],
-   "fonti": [
-    "CTIS"
-   ],
-   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-526634-46-00",
-   "titolo_originale": "A Phase 2, Multicenter, Randomized, Parallel Treatment Arms, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of CP-012B in Participants with Parkinson’s Disease with Early Morning OFF Episodes",
-   "macrogruppi": [
-    "parkinson"
-   ],
-   "condizioni": [
-    "Parkinson’s Disease With Early Morning OFF Episodes"
-   ],
-   "tipo": "interventistico",
-   "fase": "Therapeutic exploratory (Phase II)",
-   "stato": "In corso (autorizzato UE)",
-   "eta_min": null,
-   "eta_max": null,
-   "sponsor": "Contera Pharma A/S",
-   "interventi": [
-    "CP-012B -matching placebo product, CP-012B"
-   ],
-   "aggiornato_registro": "08/11/2026",
-   "descrizione_originale": null,
-   "siti": [
-    {
-     "nome": "Centro non specificato",
-     "citta": "Rome",
-     "regione": "Lazio",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Centro non specificato",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    },
-    {
-     "nome": "Centro non specificato",
-     "citta": "Pavia",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": null,
-     "responsabile": null
-    }
-   ],
-   "placebo": null,
-   "titolo_it": "Farmaco per malattia di Parkinson",
-   "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con malattia di Parkinson.",
-   "intervento_it": "Farmaco",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
    "id": "NCT02071134",
    "id_secondari": [],
    "fonti": [
@@ -18279,7 +18221,7 @@
    "interventi": [
     "None, this is a non-interventional observational study"
    ],
-   "aggiornato_registro": "2026-12-18",
+   "aggiornato_registro": "2026-12-21",
    "descrizione_originale": "The goal of this international observational study is to evaluate long-term disease outcomes and treatment safety in people with Alzheimer's disease (PwAD), by collecting real-world data from routine clinical practice across global clinical centers.\n\nThe InRAD Registry Observational Study has several aims:\n\n* To collect medical information for many years from a large group of people with Alzheimer's disease. This will be used for research, which will support improved understanding about the disease.\n* To enable researchers to look at the effectiveness, usefulness and safety of treatments for Alzheimer's disease.\n* To enable researchers to answer similar research questions and compare results in many different areas of the world.\n\nPeople with Alzheimer's disease who meet the eligibility criteria and agree to participate in the Study will be asked to visit their doctor (e.g. psychiatrist, geriatrician, or neurologist) at least once a year, or as frequently as is needed for their care. During or after their appointments they may be offered assessments, tests, medications, and treatments as determined by their doctor and their team. This is an observational data collection.",
    "siti": [
     {
@@ -19387,7 +19329,7 @@
     "Pridopidine",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-12-11",
+   "aggiornato_registro": "2026-12-21",
    "descrizione_originale": "The goal of this clinical trial is to learn if pridopidine can slow the clinical decline of Huntington's Disease (HD) in adult participants. It will also inform about the safety of pridopidine.\n\nThe main questions the study aims to answer are:\n\nDoes pridopidine slow the overall worsening of HD over 1 year? Does pridopidine slow the worsening of specific aspects of HD over 1 year, namely the clinical progression, the ability to perform daily life activities (functional capacity), the mind's ability to process information (cognition), working of the muscles (motor function), and quality of life?\n\nResearchers will compare the drug pridopidine to a placebo (a look-alike substance that contains no drug) to see if pridopidine works better than placebo to treat HD. During the first year of the study, participants will have the same chance to receive either pridopidine or placebo.\n\nParticipants will:\n\nTake 1 pridopidine or placebo capsule twice daily for 12 months. Visit the clinic 6 times within 1 year for checkups and tests.\n\nAll participants who complete this 1-year placebo-controlled study period will roll over into an additional 2-year study period during which all participants will receive pridopidine treatment, including participants who had received placebo during the first year. During this additional 2-year treatment period participants will visit the clinic a total of 6 times for checkups and tests.",
    "siti": [
     {
@@ -20286,6 +20228,92 @@
    "titolo_it": "Dispositivo medico per ictus: Robotic-assisted ankle rehabilitation device",
    "sintesi_it": "Studio che valuta un dispositivo medico (Robotic-assisted ankle rehabilitation device) in persone con ictus. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 87 partecipanti.",
    "intervento_it": "Dispositivo medico (Robotic-assisted ankle rehabilitation device)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT08005452",
+   "id_secondari": [
+    "2026-526634-46-00"
+   ],
+   "fonti": [
+    "CTIS",
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT08005452",
+   "titolo_originale": "A Study of CP-012B for Early Morning OFF Episodes in Participants With Parkinson's Disease",
+   "macrogruppi": [
+    "parkinson"
+   ],
+   "condizioni": [
+    "Parkinson's Disease With Early Morning OFF Episodes"
+   ],
+   "tipo": "interventistico",
+   "fase": "Fase 2",
+   "stato": "In reclutamento",
+   "eta_min": 40.0,
+   "eta_max": null,
+   "sponsor": "Contera Pharma A/S",
+   "interventi": [
+    "CP-012B",
+    "Placebo"
+   ],
+   "aggiornato_registro": "2026-12-21",
+   "descrizione_originale": "The goal of this clinical trial is to learn whether CP-012B, a carbidopa/levodopa (CD/LD) formulation, can reduce early morning OFF episodes in adults with Parkinson's disease (PD) when taken at bedtime in addition to their current anti-PD treatment.\n\nThe main questions it aims to answer are:\n\nDoes CP-012B reduce the frequency of mornings in which participants wake up in an OFF state compared with placebo? Does CP-012B improve morning motor symptom control, including time-to-ON after waking, compared with placebo?\n\nResearchers will compare CP-012B to placebo to see if bedtime administration of CP-012B improves early morning OFF symptoms and morning motor function in adults with Parkinson's disease.\n\nParticipants will:\n\nComplete a screening and baseline run-in period of up to 4 weeks. Record daily morning assessments in an electronic diary (eDiary), including ON/OFF status upon waking, morning time-to-ON, medication administration time, meal timing, and sleep/wake times.\n\nBe randomly assigned to receive either CP-012B or placebo. Take study drug at bedtime each day for 6 weeks in addition to their usual Parkinson's disease medications.\n\nAttend study visits and telephone follow-up assessments, including evaluations of Parkinson's disease symptoms, safety, and study drug tolerability.\n\nComplete a follow-up telephone visit approximately 2 weeks after the end of treatment.",
+   "siti": [
+    {
+     "nome": "San Raffaele Cassino",
+     "citta": "Cassino",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "ASST Gaetano Pini-Presidio Ospedaliero CTO",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico di Milano",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Fondazione IRCCS Istituto Neurologico Carlo Besta",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Istituto Neurologico Nazionale a Carattere Scientifico IRCCS Fondazione Mondino",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": true,
+   "titolo_it": "Farmaco per malattia di Parkinson: CP-012B",
+   "sintesi_it": "Studio di fase 2 che valuta un farmaco (CP-012B) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 80 partecipanti.",
+   "intervento_it": "Farmaco (CP-012B)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   }
