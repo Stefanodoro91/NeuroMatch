@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-24T10:04+00:00",
+ "generato_il": "2026-12-25T10:11+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -7766,6 +7766,72 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2022-502618-95-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2022-502618-95-00",
+   "titolo_originale": "A Phase III Multicenter, Randomized, Double-Blind, Double-Dummy, Parallel-Group Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared with Teriflunomide in Adult Patients with Relapsing Multiple Sclerosis",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Relapsing multiple sclerosis (RMS)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic confirmatory  (Phase III)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "F. Hoffmann-La Roche AG",
+   "interventi": [
+    "Aubagio Placebo, Fenebrutinib, AUBAGIO 14 mg film-coated tablets, Fenebrutinib, Fenebrutinib Placebo"
+   ],
+   "aggiornato_registro": "16/12/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Rome",
+     "regione": "Lazio",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic confirmatory  (phase iii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2022-503148-41-00",
    "id_secondari": [],
    "fonti": [
@@ -9626,6 +9692,80 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2024-511028-15-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2024-511028-15-00",
+   "titolo_originale": "A phase 2, randomized, patient and assessor blind, multicentre study comparing foetal neural stem cells transplantation to sham procedure in progressive multiple sclerosis (STEMS2)",
+   "macrogruppi": [
+    "sm"
+   ],
+   "condizioni": [
+    "Progressive Multiple Sclerosis"
+   ],
+   "tipo": "interventistico",
+   "fase": "Therapeutic exploratory (Phase II)",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Ospedale San Raffaele S.r.l.",
+   "interventi": [
+    "human fetal neural precursor cells, TACROLIMUS\r"
+   ],
+   "aggiornato_registro": "19/10/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Bergamo",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Como",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Monza",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    },
+    {
+     "nome": "Centro non specificato",
+     "citta": "Pavia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per sclerosi multipla",
+   "sintesi_it": "Studio di therapeutic exploratory (phase ii) che valuta un farmaco in persone con sclerosi multipla.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2024-511168-10-00",
    "id_secondari": [],
    "fonti": [
@@ -11024,9 +11164,9 @@
    "eta_max": null,
    "sponsor": "F. Hoffmann-La Roche AG",
    "interventi": [
-    "Amyvid 800 MBq/mL solution for injection, Amyvid 1900 MBq/mL solution for injection, Amyvid 800 MBq/mL solution for injection, [18F]MK-6240, Placebo Trontinemab, Amyvid 1900 MBq/mL solution for injection, Neuraceq 300 MBq/mL solution for injection, Trontinemab, VIZAMYL 400 MBq/mL solution for injection"
+    "Neuraceq 300 MBq/mL solution for injection, VIZAMYL 400 MBq/mL solution for injection, [18F]MK-6240, Amyvid 1900 MBq/mL solution for injection, Trontinemab, Amyvid 800 MBq/mL solution for injection, Amyvid 1900 MBq/mL solution for injection, Placebo Trontinemab, Amyvid 800 MBq/mL solution for injection"
    ],
-   "aggiornato_registro": "28/07/2026",
+   "aggiornato_registro": "24/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
