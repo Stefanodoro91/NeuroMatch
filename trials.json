@@ -1,5 +1,5 @@
 {
- "generato_il": "2026-12-28T11:10+00:00",
+ "generato_il": "2026-12-29T10:44+00:00",
  "dimostrativo": false,
  "fonti": [
   "ClinicalTrials.gov",
@@ -832,61 +832,6 @@
    "testo_generato": "regole"
   },
   {
-   "id": "NCT06064890",
-   "id_secondari": [
-    "2023-509444-10-00"
-   ],
-   "fonti": [
-    "CTIS",
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT06064890",
-   "titolo_originale": "A Study to Evaluate the Safety and Effect of AVB-101, a Gene Therapy Product, in Subjects With a Genetic Sub-type of Frontotemporal Dementia (FTD-GRN)",
-   "macrogruppi": [
-    "invecchiamento"
-   ],
-   "condizioni": [
-    "Frontotemporal Dementia",
-    "FTD",
-    "FTD-GRN",
-    "Dementia, Frontotemporal"
-   ],
-   "tipo": "interventistico",
-   "fase": "Fase 1 / Fase 2",
-   "stato": "In reclutamento",
-   "eta_min": 30.0,
-   "eta_max": 75.0,
-   "sponsor": "AviadoBio Ltd",
-   "interventi": [
-    "Intrathalamic AAV.PGRN administration",
-    "Intrathalamic AVB-101"
-   ],
-   "aggiornato_registro": "2026-08-13",
-   "descrizione_originale": "The goal of this clinical study is to learn about an investigational gene therapy product called AVB-101, which is designed to treat a disease called Frontotemporal Dementia with Progranulin Mutations (FTD-GRN). FTD-GRN is an early-onset form of dementia, a progressive brain disorder that affects behavior, language and movement. These symptoms result from below normal levels of a protein called progranulin (PGRN) in the brain, which leads to the death of nerve cells (neurons), affecting the brain's ability to function.\n\nThe main questions that the study aims to answer are:\n\n1. Is a one-time treatment with AVB-101 safe for patients with FTD-GRN?\n2. Does a one-time treatment with AVB-101 restore PGRN levels to at least normal levels?\n3. Could AVB-101 work as a treatment to slow down or stop progression of FTD-GRN?\n\nIn this study there is no placebo (a dummy pill or treatment used for comparison purposes), so all participants will receive a one-time treatment of AVB-101 delivered directly to the brain, with follow-up assessments for 5 years.",
-   "siti": [
-    {
-     "nome": "Fondazione IRCCS Istituto Neurologico Carlo Besta",
-     "citta": "Milan",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": {
-      "nome": "Giuseppe Di Fede",
-      "ruolo": "Referente dello studio",
-      "telefono": "+39 0223942260",
-      "email": "giuseppe.difede@istituto-besta.it",
-      "origine": "registro"
-     },
-     "responsabile": null
-    }
-   ],
-   "placebo": false,
-   "titolo_it": "Procedura per demenza o declino cognitivo: Intrathalamic AAV.PGRN administration",
-   "sintesi_it": "Studio di fase 1 / fase 2 che valuta una procedura (Intrathalamic AAV.PGRN administration) in persone con demenza o declino cognitivo. In totale lo studio prevede circa 18 partecipanti.",
-   "intervento_it": "Procedura (Intrathalamic AAV.PGRN administration)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
    "id": "NCT06112639",
    "id_secondari": [],
    "fonti": [
@@ -1142,7 +1087,7 @@
     "Pembrolizumab",
     "Supportive care measures"
    ],
-   "aggiornato_registro": "2026-12-14",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "The primary objective of the study is to compare sacituzumab tirumotecan combined with pembrolizumab to pembrolizumab alone with respect to overall survival (OS). The primary hypothesis is that the combination of sacituzumab tirumotecan and pembrolizumab is superior to pembrolizumab alone with respect to OS.",
    "siti": [
     {
@@ -2014,7 +1959,7 @@
     "Oxaliplatin",
     "Patritumab Deruxtecan"
    ],
-   "aggiornato_registro": "2026-12-07",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "This is a phase 1/2, multicenter, open-label umbrella platform study that will evaluate the safety and tolerability of investigational agents with pembrolizumab and fluoropyrimidine chemotherapy for the first-line (1L) treatment of participants with locally advanced unresectable or metastatic human epidermal growth factor receptor 2 (HER2)-negative gastric, gastroesophageal junction, or esophageal adenocarcinoma.\n\nThis substudy will have two phases: a safety lead-in phase and an efficacy phase. The safety lead-in phase will be used to evaluate the safety and tolerability, and to establish a recommended Phase 2 dose (RP2D) for investigational agents in combination with chemotherapy and immunotherapy. There is no formal hypothesis in this study.",
    "siti": [
     {
@@ -3188,11 +3133,11 @@
     "Gemcitabine",
     "Carboplatin"
    ],
-   "aggiornato_registro": "2026-12-22",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "Researchers want to know if sacituzumab tirumotecan given alone or with pembrolizumab can treat triple negative breast cancer (TNBC). The main goal of this study is to learn if people treated with sacituzumab tirumotecan alone or with pembrolizumab live longer overall or without the cancer growing or spreading compared to people treated with chemotherapy.",
    "siti": [
     {
-     "nome": "Policlincio Gemelli ( Site 4602)",
+     "nome": "Policlinico Agostino Gemelli ( Site 4602)",
      "citta": "Roma",
      "regione": "Lazio",
      "partner": false,
@@ -4607,7 +4552,7 @@
     "Carboplatin",
     "Rescue Medications"
    ],
-   "aggiornato_registro": "2026-12-22",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "Researchers are looking for new ways to treat metastatic cervical cancer. Cervical cancer is cancer in the cervix, the lower part of the uterus (womb). Metastatic means the cancer has spread to other parts of the body.\n\nResearchers want to learn about giving the study medicine sacituzumab tirumotecan (also called sac-TMT or MK-2870) along with pembrolizumab and bevacizumab treatments. Sac-TMT is an antibody drug conjugate, which is a type of medicine that attaches to specific targets on cancer cells and delivers treatment to destroy those cells.\n\nThe goals of this study are to learn:\n\n* About the safety of sac-TMT with pembrolizumab and bevacizumab, and if people tolerate them when given together, and\n* If people who receive sac-TMT and pembrolizumab, with or without bevacizumab, live longer overall or without their cancer getting worse as compared to those who receive standard treatment",
    "siti": [
     {
@@ -5492,10 +5437,10 @@
      "regione": "Lombardia",
      "partner": false,
      "contatto": {
-      "nome": "Barbara Borroni, MD",
+      "nome": null,
       "ruolo": "Referente dello studio",
-      "telefono": "+39 0303501358",
-      "email": "bborroni@fatebenefratelli.eu",
+      "telefono": "+39 0303501360",
+      "email": "sct.irccs@fatebenefratelli.eu",
       "origine": "registro"
      },
      "responsabile": "Barbara Borroni, MD"
@@ -5584,7 +5529,7 @@
    "interventi": [
     "mirtazapine"
    ],
-   "aggiornato_registro": "2026-02-24",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "Rett Syndrome (RTT) is a rare neurodevelopmental disorder caused by an MECP2 gene mutation on the X chromosome, primarily affecting females. It causes progressive motor and cognitive decline, loss of speech, repetitive hand movements, breathing issues, seizures, and sleep problems. Given RTT's association with reduced monoamine levels, antidepressants like mirtazapine (MTZ) may help.Preclinical studies in MeCP2-mutant mice and early adult RTT trials showed that MTZ improved respiratory, motor, and neurological function, sleep, and mood, prompting this pediatric and young adult study. The MirtaRett trial is a multicenter, open-label, single-arm, phase II study enrolling 54 female RTT patients (ages 5-40), divided into groups of 18 (5-10, 11-17, 18-40 years). It aims to evaluate MTZ's safety and efficacy for mood, sleep, and motor symptoms, particularly hand control. Other ares of investigation include autonomic function, behavior, caregiver burden, clinical severity, and neuronal plasticity and metabolic biomarkers. Patients will receive escalating doses of MTZ oral solution: initial low doses (3.75-15 mg/day) for two weeks, followed by optimal doses (7.5-30 mg/day) for six months. Safety, tolerability, and symptoms will be monitored over 10 months (3-month screening, 6-month treatment, 1-month follow-up). The study is conducted at four Italian RTT-specialized hospitals, led by the University of Trieste. Partner sites are in Italy, specifically at the hospitals in Milan, Genov",
    "siti": [
     {
@@ -5931,56 +5876,6 @@
    "titolo_it": "Procedura per demenza o declino cognitivo: Neuraxial anesthesia",
    "sintesi_it": "Studio che valuta una procedura (Neuraxial anesthesia) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. In totale lo studio prevede circa 100 partecipanti.",
    "intervento_it": "Procedura (Neuraxial anesthesia)",
-   "cosa_comporta_it": null,
-   "testo_generato": "regole"
-  },
-  {
-   "id": "NCT07505784",
-   "id_secondari": [],
-   "fonti": [
-    "ClinicalTrials.gov"
-   ],
-   "url": "https://clinicaltrials.gov/study/NCT07505784",
-   "titolo_originale": "Transcranial Alternating Current Stimulation in Frontotemporal Dementia",
-   "macrogruppi": [
-    "invecchiamento"
-   ],
-   "condizioni": [
-    "Transcranial Alternating Current Stimulation",
-    "Frontotemporal Dementia (FTD)"
-   ],
-   "tipo": "interventistico",
-   "fase": null,
-   "stato": "In reclutamento",
-   "eta_min": 40.0,
-   "eta_max": null,
-   "sponsor": "IRCCS Centro San Giovanni di Dio Fatebenefratelli",
-   "interventi": [
-    "Transcranial Alternating Current Stimulation",
-    "Sham Transcranial Alternating Current Stimulation"
-   ],
-   "aggiornato_registro": "2026-09-24",
-   "descrizione_originale": "The aim of the study is to evaluate the safety, feasibility, clinical and biological efficacy, and predictors of efficacy of an intervention consisting of transcranial alternating current stimulation (tACS) in patients with Frontotemporal Dementia (FTD).\n\nIn addition to typical symptoms, FTD also present alterations in brain oscillations. In animal models of neurodegeneration, restoration of oscillations via neuronal \"entrainment\" phenomena has demonstrated a significant reduction in toxic protein accumulation, resulting in improved cognitive function.\n\ntACS is a neurophysiological noninvasive method of neuromodulation increasingly studied for its therapeutic potential. It has been shown to safely modulate the oscillatory frequencies underlying multiple cognitive functions, including verbal memory, perception, and working memory.\n\nIn light of this evidence, it is proposed to apply a single-session treatment of β-tACS stimulation in patients with FTD and to evaluate its clinical effects, oscillatory modifications by EEG, and changes in neurophysiological indices such as short intracortical inhibition (SICI) and intracortical facilitation (ICF), both compromised in the disease.\n\nThe study has a cross-over design (multicenter, randomized, placebo-controlled and double-blind), with FTD patients randomly assigned to one of the two arms: i) Group 1, who will receive a real tACS session first (1h); ii) Group 2, who will instead undergo a sham tACS session (1h). In the next phase (cr",
-   "siti": [
-    {
-     "nome": "IRCCS Istituto Centro San Giovanni Di Dio - Fatebenefratelli",
-     "citta": "Brescia",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": {
-      "nome": "Barbara Borroni, MD",
-      "ruolo": "Referente dello studio",
-      "telefono": "+39 0303501358",
-      "email": "bborroni@fatebenefratelli.eu",
-      "origine": "registro"
-     },
-     "responsabile": "Barbara Borroni, MD"
-    }
-   ],
-   "placebo": true,
-   "titolo_it": "Dispositivo medico per demenza o declino cognitivo: Transcranial Alternating Current Stimulation",
-   "sintesi_it": "Studio che valuta un dispositivo medico (Transcranial Alternating Current Stimulation) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 30 partecipanti.",
-   "intervento_it": "Dispositivo medico (Transcranial Alternating Current Stimulation)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -6850,20 +6745,6 @@
    "descrizione_originale": "The aim of the study is to evaluate the clinical and biological efficacy, as well as predictors of efficacy, of a home-based intervention combining transcranial alternating current stimulation (tACS) with individualized computerized cognitive training in patients with mild Alzheimer's disease (AD).\n\nIn neurodegenerative diseases, including AD, neurodegeneration is accompanied by alterations in brain oscillatory activity. Restoration of these oscillations through neuronal entrainment has shown beneficial effects in animal models, while previous studies in patients with AD have demonstrated that gamma-frequency tACS applied over the precuneus is safe and well tolerated and is associated with improvements in cognitive performance and cholinergic function, as well as modulation of brain oscillatory activity. Cognitive rehabilitation may also improve memory performance in patients with mild AD. Based on this evidence, the present study investigates a multimodal approach combining gamma-tACS with individualized computerized memory training.\n\nThe study is a multicenter, randomized, placebo-controlled, double-blind trial involving 30 participants with mild AD. Participants will be randomly assigned to one of two groups: Group 1 will receive real gamma-tACS for 8 weeks (5 sessions/week, 60 minutes/session) combined with cognitive training (2 sessions/week, 30 minutes/session); Group 2 will receive sham tACS according to the same schedule, combined with the same cognitive training. tAC",
    "siti": [
     {
-     "nome": "IRCCS Istituto Centro San Giovanni Di Dio - Fatebenefratelli",
-     "citta": "Brescia",
-     "regione": "Lombardia",
-     "partner": false,
-     "contatto": {
-      "nome": "Barbara Borroni, MD",
-      "ruolo": "Referente dello studio",
-      "telefono": "+39 0303501358",
-      "email": "bborroni@fatebenefratelli.eu",
-      "origine": "registro"
-     },
-     "responsabile": "Barbara Borroni, MD"
-    },
-    {
      "nome": "IRCCS S. Maria Nascente - Fondazione Don Carlo Gnocchi",
      "citta": "Milan",
      "regione": "Lombardia",
@@ -6876,6 +6757,14 @@
       "origine": "registro"
      },
      "responsabile": null
+    },
+    {
+     "nome": "IRCCS Istituto Centro San Giovanni Di Dio - Fatebenefratelli",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": "Barbara Borroni, MD"
     }
    ],
    "placebo": true,
@@ -10294,6 +10183,48 @@
    "testo_generato": "regole"
   },
   {
+   "id": "2023-509444-10-00",
+   "id_secondari": [],
+   "fonti": [
+    "CTIS"
+   ],
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2023-509444-10-00",
+   "titolo_originale": "A Phase 1/2 Open-Label, Ascending Dose, Multicentre Study to Evaluate the Safety and Preliminary Efficacy of AVB-101 Administered by Bilateral Intrathalamic Infusion in Subjects With Frontotemporal Dementia With Progranulin Mutations (FTD-GRN)",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Frontotemporal Dementia With Progranulin Mutations (FTD-GRN)"
+   ],
+   "tipo": "interventistico",
+   "fase": "Phase I and Phase II (Integrated)- First administration to humans",
+   "stato": "In corso (autorizzato UE)",
+   "eta_min": null,
+   "eta_max": null,
+   "sponsor": "Aviadobio Limited",
+   "interventi": [
+    "AVB-101"
+   ],
+   "aggiornato_registro": "23/09/2026",
+   "descrizione_originale": null,
+   "siti": [
+    {
+     "nome": "Centro non specificato",
+     "citta": "Milan",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": null,
+   "titolo_it": "Farmaco per demenza o declino cognitivo",
+   "sintesi_it": "Studio di phase i and phase ii (integrated)- first administration to humans che valuta un farmaco in persone con demenza o declino cognitivo.",
+   "intervento_it": "Farmaco",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
    "id": "2023-509853-29-00",
    "id_secondari": [],
    "fonti": [
@@ -12356,7 +12287,7 @@
    "interventi": [
     "[18F]MK-6240, Neuraceq 300 MBq/mL solution for injection, Amyvid 800 MBq/mL solution for injection, Amyvid 1900 MBq/mL solution for injection, Amyvid 1900 MBq/mL solution for injection, VIZAMYL 400 MBq/mL solution for injection, Amyvid 800 MBq/mL solution for injection, VIZAMYL 400 MBq/mL solution for injection, Placebo Trontinemab, Trontinemab"
    ],
-   "aggiornato_registro": "23/12/2026",
+   "aggiornato_registro": "28/12/2026",
    "descrizione_originale": null,
    "siti": [
     {
@@ -13768,7 +13699,7 @@
     "Treatment for intracranial aneurysms",
     "Treatment for Acute Ischemic Stroke"
    ],
-   "aggiornato_registro": "2026-09-15",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "Post market surveillance registry",
    "siti": [
     {
@@ -16271,7 +16202,7 @@
     "Remibrutinib oral treatment",
     "Ocrelizumab"
    ],
-   "aggiornato_registro": "2026-10-26",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "The purpose of this Phase 3b study is to assess the efficacy, safety and tolerability of remibrutinib after switching from ocrelizumab and compared to continuous ocrelizumab treatment, in patients living with relapsing multiple sclerosis (plwRMS).",
    "siti": [
     {
@@ -16680,7 +16611,7 @@
     "KarXT",
     "KarX-EC"
    ],
-   "aggiornato_registro": "2026-12-02",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "The purpose of this study is to evaluate the long-term efficacy and safety of combined formulation of xanomeline tartrate/trospium chloride in an immediate release (IR) capsule (KarXT) and xanomeline enteric capsules (KarX-EC) in participants with agitation associated with Alzheimer's Disease who completed the parent studies CN012-0023 or CN012-0024.",
    "siti": [
     {
@@ -18751,7 +18682,7 @@
     "Votoplam (blinded)",
     "Placebo"
    ],
-   "aggiornato_registro": "2026-12-03",
+   "aggiornato_registro": "2026-12-28",
    "descrizione_originale": "The purpose is to assess safety and tolerability of votoplam and to determine whether votoplam slows disease progression in patients with early symptomatic Huntington's disease (HD) compared to the control arm.\n\nHTT227 - current compound code (former code is PTC518 from PTC Therapeutics), HTT227 is Novartis code under Novartis sponsorship.",
    "siti": [
     {
@@ -19188,6 +19119,50 @@
    "titolo_it": "Intervento per malattia di Parkinson: NIO752",
    "sintesi_it": "Studio di fase 3 che valuta un intervento (NIO752) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 300 partecipanti.",
    "intervento_it": "Intervento (NIO752)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT07505784",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT07505784",
+   "titolo_originale": "Transcranial Alternating Current Stimulation in Frontotemporal Dementia",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Transcranial Alternating Current Stimulation",
+    "Frontotemporal Dementia (FTD)"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "In reclutamento",
+   "eta_min": 40.0,
+   "eta_max": null,
+   "sponsor": "IRCCS Centro San Giovanni di Dio Fatebenefratelli",
+   "interventi": [
+    "Transcranial Alternating Current Stimulation",
+    "Sham Transcranial Alternating Current Stimulation"
+   ],
+   "aggiornato_registro": "2026-09-24",
+   "descrizione_originale": "The aim of the study is to evaluate the safety, feasibility, clinical and biological efficacy, and predictors of efficacy of an intervention consisting of transcranial alternating current stimulation (tACS) in patients with Frontotemporal Dementia (FTD).\n\nIn addition to typical symptoms, FTD also present alterations in brain oscillations. In animal models of neurodegeneration, restoration of oscillations via neuronal \"entrainment\" phenomena has demonstrated a significant reduction in toxic protein accumulation, resulting in improved cognitive function.\n\ntACS is a neurophysiological noninvasive method of neuromodulation increasingly studied for its therapeutic potential. It has been shown to safely modulate the oscillatory frequencies underlying multiple cognitive functions, including verbal memory, perception, and working memory.\n\nIn light of this evidence, it is proposed to apply a single-session treatment of β-tACS stimulation in patients with FTD and to evaluate its clinical effects, oscillatory modifications by EEG, and changes in neurophysiological indices such as short intracortical inhibition (SICI) and intracortical facilitation (ICF), both compromised in the disease.\n\nThe study has a cross-over design (multicenter, randomized, placebo-controlled and double-blind), with FTD patients randomly assigned to one of the two arms: i) Group 1, who will receive a real tACS session first (1h); ii) Group 2, who will instead undergo a sham tACS session (1h). In the next phase (cr",
+   "siti": [
+    {
+     "nome": "IRCCS Istituto Centro San Giovanni Di Dio - Fatebenefratelli",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": "Barbara Borroni, MD"
+    }
+   ],
+   "placebo": true,
+   "titolo_it": "Dispositivo medico per demenza o declino cognitivo: Transcranial Alternating Current Stimulation",
+   "sintesi_it": "Studio che valuta un dispositivo medico (Transcranial Alternating Current Stimulation) in persone con demenza o declino cognitivo. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 30 partecipanti.",
+   "intervento_it": "Dispositivo medico (Transcranial Alternating Current Stimulation)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   },
@@ -20340,6 +20315,49 @@
    "titolo_it": "Farmaco per malattia di Parkinson: CP-012B",
    "sintesi_it": "Studio di fase 2 che valuta un farmaco (CP-012B) in persone con malattia di Parkinson. I partecipanti sono assegnati a caso a gruppi diversi. Uno dei gruppi riceve un placebo, cioè un trattamento senza principio attivo. Né i partecipanti né i medici sanno a quale gruppo si appartiene (doppio cieco). In totale lo studio prevede circa 80 partecipanti.",
    "intervento_it": "Farmaco (CP-012B)",
+   "cosa_comporta_it": null,
+   "testo_generato": "regole"
+  },
+  {
+   "id": "NCT08010730",
+   "id_secondari": [],
+   "fonti": [
+    "ClinicalTrials.gov"
+   ],
+   "url": "https://clinicaltrials.gov/study/NCT08010730",
+   "titolo_originale": "FRONTotemporal Dementia Incidence European Research Study",
+   "macrogruppi": [
+    "invecchiamento"
+   ],
+   "condizioni": [
+    "Frontotemporal Dementia (FTD)",
+    "Frontotemporal Lobar Degeneration (FTLD)"
+   ],
+   "tipo": "interventistico",
+   "fase": null,
+   "stato": "Reclutamento in apertura",
+   "eta_min": 18.0,
+   "eta_max": null,
+   "sponsor": "IRCCS Centro San Giovanni di Dio Fatebenefratelli",
+   "interventi": [
+    "Blood sample collection"
+   ],
+   "aggiornato_registro": "2026-12-28",
+   "descrizione_originale": "FRONTIERS is a prospective, interventistic non pharmacological study investigating the incidence of monogenic and sporadic Frontotemporal Lobar Degeneration (FTLD)-associated syndromes across different European Centers. Notably, behavioural variant frontotemporal dementia (bvFTD), Primary Progressive Aphasia (PPA), Progressive Supranuclear Palsy (PSP), Corticobasal Syndrome (CBS) and FTD-Amyotrophic Lateral Sclerosis (FTD-ALS) will be included.\n\nSpecifically, we aim to define the incident cases of sporadic and monogenic FTD, including both the most common FTD causative mutations (C9orf72, GRN, MAPT) and rarer variants. Variants of uncertain significance (VUS) will not be considered.\n\nBesides, it aims to describe disease trajectories and survival rates of FTLD- associated syndromes. To this end, genetic, clinical, biological and imaging data will be collected depending on their availability. The study will be monitored on the basis of International Conference on Harmonization/WHO Good Clinical Practice (ICH-GCP) standards, under the auspices of the PIs. A PI for each participating Centre will be identified.",
+   "siti": [
+    {
+     "nome": "IRCCS Centro San Giovanni di Dio Fatebenefratelli",
+     "citta": "Brescia",
+     "regione": "Lombardia",
+     "partner": false,
+     "contatto": null,
+     "responsabile": null
+    }
+   ],
+   "placebo": false,
+   "titolo_it": "Procedura per demenza o declino cognitivo: Blood sample collection",
+   "sintesi_it": "Studio che valuta una procedura (Blood sample collection) in persone con demenza o declino cognitivo. In totale lo studio prevede circa 300 partecipanti.",
+   "intervento_it": "Procedura (Blood sample collection)",
    "cosa_comporta_it": null,
    "testo_generato": "regole"
   }
